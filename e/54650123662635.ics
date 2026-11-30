@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54650123662635@didiowen
+DTSTAMP:20261130T002424Z
+DTSTART:20270217T200000Z
+DTEND:20270217T210000Z
+SUMMARY:[混合] Lunch Club Series | Transport Amphoras and Tree Rings: the
+  Date of the Kyrenia Shipwreck
+LOCATION:Building 500\, Archaeology Center\, 106
+URL:https://events.stanford.edu/event/lunch-club-series-transport-amphoras-
+ and-tree-rings-the-date-of-the-kyrenia-shipwreck
+DESCRIPTION:https://events.stanford.edu/event/lunch-club-series-transport-a
+ mphoras-and-tree-rings-the-date-of-the-kyrenia-shipwreck\n線上連結: ht
+ tps://stanford.zoom.us/webinar/register/WN__OqxHMVkS1S3msg63rhbaQ\n\nLunch
+  Club provides affiliates of the Stanford Archaeology Center with a commun
+ ity-oriented forum for engagement with current issues in archaeology. On F
+ eb 17\, 2027\, we will host Dr.Mark Lawall from University of Manitoba.\n\
+ nAbstract\n\nThe Kyrenia shipwreck\, first discovered in 1965\, is one of 
+ the most thoroughly investigated shipwreck sites of the Mediterranean worl
+ d. Researchers’ views of the date of the wreck and hence its broader his
+ torical context have changed over the ensuing decades from its initial dis
+ covery. From the 1970s through early 2000s the consensus view placed the d
+ ate of the wreck in the late 4th century BC. Renewed study of the amphora 
+ material in the early 2000s suggested lowering that date to the 290s\, and
+  the first final report volume (2023) argued for a date very early in the 
+ 3rd century. Dendrochronological and radiocarbon dating more recently argu
+ es for a date in the 280s or even 270s BC. \n\nThis most recent shift in t
+ he chronology raises multiple challenges for the interpretation of the wre
+ ck’s cargo and more generally for archaeologists’ views of shipwrecks 
+ as ‘time capsules’. If the later date is correct\, then the amphoras o
+ n board (mostly Rhodian) were more than a decade old when filled and loade
+ d on the ill-fated voyage – if the amphora chronology built largely from
+  epigraphy and fixed points from sites on land is correct. Alternatively\,
+  if the current ‘land-based’ amphora chronology is wrong and must be l
+ owered by ten or more years\, then scholars m
+END:VEVENT
+END:VCALENDAR

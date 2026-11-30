@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54650228377308@didiowen
+DTSTAMP:20261130T002425Z
+DTSTART:20270120T200000Z
+DTEND:20270120T210000Z
+SUMMARY:[混合] Lunch Club Series| Maroon Archaeology\, Heritage\, and Res
+ torative Justice
+LOCATION:Building 500\, Archaeology Center\, 106
+URL:https://events.stanford.edu/event/lunch-club-series-maroon-archaeology-
+ heritage-and-restorative-justice
+DESCRIPTION:https://events.stanford.edu/event/lunch-club-series-maroon-arch
+ aeology-heritage-and-restorative-justice\n線上連結: https://stanford.z
+ oom.us/webinar/register/WN_HlPuo8uDTOWe2CJYjP52mw\n\nLunch Club provides a
+ ffiliates of the Stanford Archaeology Center with a community-oriented for
+ um for engagement with current issues in archaeology. On Jan 20\, 2027\, w
+ e will host Dr.Uzi Baram from New College of Florida.\n\nAbstract:\n\nA tw
+ o-decade commitment to research on the early 19th century Angola Maroon Co
+ mmunity on Gulf Coast Florida provides perspectives on archaeology as heri
+ tage. Once a legend known to a few on Andros the Bahamas and in Bradenton 
+ Florida\, Angola now represents a chapter in the struggle throughout Flori
+ da by freedom seekers resisting slavery. From a “radical openness” for
+  historical archaeological research to descendants reviving their heritage
+  through joyous celebrations\, I discuss the dynamics for repairing the sh
+ attering of history\, re-storying and narrative sovereignty\, and communit
+ y-based archaeology as restorative justice. I trace how fieldwork\, descen
+ dant-led interpretation\, and heritage advocacy expand understandings of r
+ esistance\, transnational solidarity\, and an inspiring heritage.
+END:VEVENT
+END:VCALENDAR
