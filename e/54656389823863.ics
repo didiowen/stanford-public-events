@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54656389823863@didiowen
+DTSTAMP:20261201T122801Z
+DTSTART:20261207T033000Z
+DTEND:20261207T053000Z
+SUMMARY:[現場] Matthew Welch: New Works by Stanford Graduate Composers
+LOCATION:Braun Music Center\, Braun Rehearsal Hall
+URL:https://events.stanford.edu/event/matthew-welch-graduate-composers
+DESCRIPTION:https://events.stanford.edu/event/matthew-welch-graduate-compos
+ ers\n\nMatthew Welch premieres works for the Highland Bagpipe by Stanford 
+ Graduate composers Stella Song\, Mercedes Montemayor Elosúa\, Alexander W
+ u\, and Nicholas Shaheed.\n\nMatthew Welch is a composer of innovative ope
+ ra and genre-resisting concert music. Named one of “14 artists changing 
+ the future of opera\,” by Huffington Post\, and regarded as “a compose
+ r possessed of both rich imagination and the skill to bring his fancies to
+  life” (Time Out NYC)\, Matthew’s musical adventures and collaborative
+  spirit have brought him to work with some of today’s most noted musical
+  personalities: Anthony Braxton\, Martin Bresnick\, Aaron Jay Kernis\, Dav
+ id Lang\, Alvin Lucier\, Ikue Mori\, Zeena Parkins\, Julia Wolfe\, and Joh
+ n Zorn. Mixing his backgrounds in bagpipes\, gamelan\, experimental\, clas
+ sical\, rock and improvised music\, Welch’s compositional sound is world
+ ly and eclectic in material\, yet personal and seamless in style.\n\nFor m
+ ore about Matthew\, visit https://www.matthewwelchmusic.com/.\n\nAdmission
+  Information\n\nFree admission.
+END:VEVENT
+END:VCALENDAR
