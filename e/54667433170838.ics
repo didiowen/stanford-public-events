@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54667433170838@didiowen
+DTSTAMP:20261201T232440Z
+DTSTART:20270115T200000Z
+DTEND:20270115T210000Z
+SUMMARY:[混合] CSCS William C. Dement Seminar Series: " From REM Sleep-Ac
+ tive MCH Neurons to Developing Sleep EEG-Based Biomarkers for Substance Us
+ e Disorders" with Yanhua Huang\, Ph.D.
+LOCATION:Li Ka Shing Center\, LK209 
+URL:https://events.stanford.edu/event/cscs-william-c-dement-seminar-series-
+ from-rem-sleep-active-mch-neurons-to-developing-sleep-eeg-based-biomarkers
+ -for-substance-use-disorders-with-yanhua-huang-phd
+DESCRIPTION:https://events.stanford.edu/event/cscs-william-c-dement-seminar
+ -series-from-rem-sleep-active-mch-neurons-to-developing-sleep-eeg-based-bi
+ omarkers-for-substance-use-disorders-with-yanhua-huang-phd\n線上資訊:\
+ nhttps://stanford.zoom.us/j/99004753637?pwd=RWVUem1FbTNneFhlVFF1Z0l6Mi90UT
+ 09\n\nPlease join us for this month's Center for Sleep and Circadian Scien
+ ces William C. Dement Seminar Series!\n\n"From REM Sleep-Active MCH Neuron
+ s to Developing Sleep EEG-Based Biomarkers for Substance Use Disorders"\n\
+ nFriday\, January 15th\, 2027 at 12pm PST\n\nYanhua Huang\, Ph.D.\nAssocia
+ te Professor\, Dept of Psychiatry\, University of Pittsburgh\nPittsburgh F
+ oundation Endowed Professor in Brain and Behavior Research\n\nLocation: Li
+  Ka Shing Center\, Room LK209 (291 Campus Drive\, Stanford\, CA 94305)\n\n
+ Zoom link: https://stanford.zoom.us/j/99004753637?pwd=RWVUem1FbTNneFhlVFF1
+ Z0l6Mi90UT09
+END:VEVENT
+END:VCALENDAR

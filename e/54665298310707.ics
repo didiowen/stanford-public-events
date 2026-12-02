@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//didiowen//stanford-public-events//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:mine-54001269249966@didiowen
-DTSTAMP:20260917T233312Z
-DTSTART:20270505T193000Z
-DTEND:20270505T210000Z
+UID:mine-54665298310707@didiowen
+DTSTAMP:20261201T172425Z
+DTSTART:20270407T193000Z
+DTEND:20270407T210000Z
 SUMMARY:[現場] Noon Concert: Cello Students of Stephen Harrison
 LOCATION:Braun Music Center\, Campbell Recital Hall
 URL:https://events.stanford.edu/event/noon-harrison-spr27
