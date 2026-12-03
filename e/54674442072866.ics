@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54674442072866@didiowen
+DTSTAMP:20261202T182422Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:[現場] F1RST FR(IDA)Y: 🫀heart & hearth🕯️
+LOCATION:Harmony House
+URL:https://events.stanford.edu/event/f1rst-friday-3
+DESCRIPTION:https://events.stanford.edu/event/f1rst-friday-3\n報名/票券
+ : https://luma.com/86qemgku\n\nWith the holidays approaching\, we want to 
+ create an evening centered around connection\, creativity\, and showing up
+  for others. Come celebrate the end of the quarter & build community on- a
+ nd off-campus!\n\n​❄ HOLIDAY CARDS FOR INCARCERATED FOLKS: Help us rea
+ ch our goal of 100 holiday letters for incarcerated community members!\n
+ 🕯️ CRAFTS\, CRAFTS\, CRAFTS: Come make your own DIY candles\, embosse
+ d metal ornaments\, and paper lanterns\n🍿 SCREENING OF SING SING (2023)
+ \n☕️ HOT COCOA\, POPCORN\, & WINGS (vegan option will be available!)\n
+ \n​With the storm taking its toll on the Bay\, and a long cold\, wet win
+ ter ahead\, we’re also hosting a fundraiser for Town Bizness\, an Oaklan
+ d-based non-profit supporting unhoused folks surviving the streets. As a l
+ ittle extra holiday treat\, donate for a chance to win a full year of Adob
+ e Creative Cloud! Your contribution helps support our neighbors while givi
+ ng you the chance to take home an amazing tool!
+END:VEVENT
+END:VCALENDAR

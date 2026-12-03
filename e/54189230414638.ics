@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54189230414638@didiowen
+DTSTAMP:20261202T221430Z
+DTSTART:20270209T003000Z
+DTEND:20270209T024500Z
+SUMMARY:[現場] Museum as Muse - Poetry at the Anderson Collection
+LOCATION:Anderson Collection
+URL:https://events.stanford.edu/event/museum-as-muse-poetry-at-the-anderson
+ -collection-3242
+DESCRIPTION:https://events.stanford.edu/event/museum-as-muse-poetry-at-the-
+ anderson-collection-3242\n報名/票券: https://docs.google.com/forms/d/e
+ /1FAIpQLSeZCJ3xsQG-c8_D-aCpGIdyPe-d1JzgvB1bEtlbP2-SHRpUNQ/viewform\n\nBay 
+ Area poets and Stanford students share poems inspired by the Anderson Coll
+ ection\, featuring readings by Lee Herrick\, Rachel Richardson\, Lisa Rose
+ nberg\, and Dāshaun Washington. Travel through the museum to hear poets r
+ ead alongside the works that inspired them. Come learn about their process
+  and write a little something of your own in response to prompts the poets
+  will offer. We hope you'll go home with inspiration and the seeds of ekph
+ rastic poems of your own!\n\nMonday\, February 8\, 2027\n\n4:30 PM - Doors
+  open\n5 PM - Readings\n6 PM - Art viewing\, Q&A & book signing\n\nWe invi
+ te you to arrive early to view the artworks up close ahead of the readings
+ .\n\nAnderson Collection\n314 Lomita Drive
+END:VEVENT
+END:VCALENDAR
