@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54683698535292@didiowen
+DTSTAMP:20261203T192434Z
+DTSTART:20270122T000000Z
+DTEND:20270122T003000Z
+SUMMARY:[現場] Tour Denning House\, home to Knight-Hennessy Scholars
+LOCATION:Denning House
+URL:https://events.stanford.edu/event/tour-denning-house-home-to-knight-hen
+ nessy-scholars-4432
+DESCRIPTION:https://events.stanford.edu/event/tour-denning-house-home-to-kn
+ ight-hennessy-scholars-4432\n\nJoin a free tour of Denning House and explo
+ re its treehouse-inspired architecture and art collection.\n\nBuilt in 201
+ 8 specifically to house Knight-Hennessy Scholars\, Denning House provides 
+ an inspiring venue for scholars\, staff\, and visitors\, and a magnificent
+  setting for art. A gift from Roberta Bowman Denning\, '75\, MBA '78\, and
+  Steve Denning\, MBA '78\, made the building possible. Read more about Den
+ ning House in Stanford News.\n\nTour size is limited. Registration is requ
+ ired to attend a tour of Denning House.\n\nNote: Most parking at Stanford 
+ is free of charge after 4 pm. Denning House is in box J6 on the Stanford P
+ arking Map. Please see Stanford Parking for more information on visitor pa
+ rking at Stanford. Tours last approximately 30 minutes.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54682065507368@didiowen
+DTSTAMP:20261203T145510Z
+DTSTART:20270319T153000Z
+DTEND:20270319T230000Z
+SUMMARY:[現場] Pediatric Procedural Skills Boot Camp
+LOCATION:Revive for Resuscitation Excellence at Stanford Medicine Children'
+ s Hospital
+URL:https://events.stanford.edu/event/pediatric-procedural-skills-boot-camp
+DESCRIPTION:https://events.stanford.edu/event/pediatric-procedural-skills-b
+ oot-camp\n報名/票券: https://stanford.cloud-cme.com/course/courseoverv
+ iew?P=5&EID=60413\n\nOverviewThe Pediatric Skills Bootcamp is an immersive
+ \, one-day simulation-based course designed for pediatric hospitalists\, e
+ mergency physicians\, and advanced practice providers to sharpen their ski
+ lls in the management of critically ill children. Through high-fidelity si
+ mulation\, hands-on procedural practice\, focused didactics\, small-group 
+ skills stations\, and facilitated debriefing\, participants will practice 
+ high-stakes\, low-frequency procedures and navigate challenging pediatric 
+ emergencies in a supportive learning environment. Course content includes 
+ advanced airway management\, vascular access\, CPR and defibrillation\, re
+ spiratory failure\, shock\, and cardiac arrest. Going beyond traditional r
+ esuscitation algorithm review\, the Bootcamp emphasizes the integration of
+  technical skills\, clinical decision-making\, leadership\, teamwork\, and
+  crisis resource management in realistic clinical scenarios. Join us for a
+  dynamic day of deliberate practice and collaborative learning\, and retur
+ n to your clinical setting better prepared for the moments that matter mos
+ t.\n\nRegistrationPhysicians: $250\nAPPs: $250\nFellows/Residents: $250\n\
+ nCreditsAMA PRA Category 1 Credits™ (5.00 hours)\, Non-Physician Partici
+ pation Credit (5.00 hours)\n\nTarget AudienceSpecialties - Emergency Medic
+ ine & Trauma\, PediatricsProfessions - Fellow/Resident\, Physician\, Physi
+ cian Associate\n ObjectivesAt the conclusion of this activity\, learners s
+ hould be able to:\n1. Recognize and initiate appropriate management of hig
+ h-ac
+END:VEVENT
+END:VCALENDAR

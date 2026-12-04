@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54685080818076@didiowen
+DTSTAMP:20261203T225423Z
+DTSTART:20261214T200000Z
+DTEND:20261214T210000Z
+SUMMARY:[混合] Annie Liang | AI and the Production of Ideas
+LOCATION:Gates Computer Science Building\, 119
+URL:https://events.stanford.edu/event/annie-liang-ai-and-the-production-of-
+ ideas
+DESCRIPTION:https://events.stanford.edu/event/annie-liang-ai-and-the-produc
+ tion-of-ideas\n報名/票券: https://digitaleconomy.stanford.edu/event/an
+ nie-liang-del-seminar-series/\n\nWe study a model of research with artific
+ ial intelligence (AI). Researchers choose how much to rely on AI and how m
+ any ideas to produce. Greater reliance lowers production costs and raises 
+ expected idea quality up to a point\, but makes ideas more correlated. Res
+ earchers earn private rewards for their own ideas and benefit from the res
+ earch frontier\, which we define as a weighted average of the community's 
+ best ideas. We compare Nash equilibria with and without AI in large resear
+ ch communities.\n\nWhen idea quality is Gaussian\, we obtain a stark negat
+ ive result: access to AI lowers the frontier by a nonvanishing proportion 
+ and makes everyone worse off. When idea quality has a power-law tail\, a r
+ eturns-to-scale index determines the comparison: AI raises the frontier an
+ d welfare when the index exceeds one\, and lowers both when it is below on
+ e. We also extend the model to a dynamic economy and show that the same co
+ ndition governs long-run GDP growth rates.
+END:VEVENT
+END:VCALENDAR
