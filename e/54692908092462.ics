@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54692908092462@didiowen
+DTSTAMP:20261204T234803Z
+DTSTART:20270114T220000Z
+DTEND:20270114T233000Z
+SUMMARY:[現場] Introduction to Agentic AI Workflows
+LOCATION:Green Library\, Hohbach Hall Presentation Room
+URL:https://events.stanford.edu/event/introduction-to-agentic-ai-workflows
+DESCRIPTION:https://events.stanford.edu/event/introduction-to-agentic-ai-wo
+ rkflows\n報名/票券: https://appointments.library.stanford.edu/event/18
+ 163764\n\nThis workshop offers a practical introduction to agentic AI work
+ flows: how AI agents work\, when they may be useful for research\, and how
+  to integrate them responsibly into your research process.\n\nDate and Tim
+ e: 2:00PM–3:30PM\, Thursday\, January 14Location: Hohbach Hall Presentat
+ ion Room\, Green LibraryInstructor: Jooyeon Hahm (Head of Data Science Tra
+ ining & Consultation)We’ll begin with a brief overview of AI agents\, wh
+ at enables them to carry out multistep tasks\, and the benefits and limita
+ tions of using them in research. We’ll then introduce the 5 C’s of Age
+ ntic Research:\n\nCalibrate: Test a system before trusting it.Containerize
+ : Set clear boundaries for its work.Contextualize: Give it the information
+  it needs to understand the task.Compartmentalize: Break workflows into di
+ screte steps with checkpoints.Corroborate: Verify and validate its outputs
+ .Participants will apply these principles in hands-on experiments using St
+ anford-approved tools and examples from their own research. They’ll test
+  AI capabilities\, identify limitations\, and discuss where human review i
+ s essential.\n\nPlease complete the following before the workshop.\n\nActi
+ vate your Stanford-provided Claude and ChatGPT accounts by following the U
+ IT instruction. (Activation through a Service Now ticket may take a few da
+ ys\, so please plan accordingly.)Claude for EducationOpenAI ChatGPT EduGem
+ ini Enterprise AI: the Standard tier is already available to a Stanford Go
+ ogle account user. No need for activation.Install at least
+END:VEVENT
+END:VCALENDAR

@@ -4,10 +4,10 @@ PRODID:-//didiowen//stanford-public-events//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mine-54357939252651@didiowen
-DTSTAMP:20261027T233823Z
+DTSTAMP:20261204T231205Z
 DTSTART:20270121T170000Z
 DTEND:20270121T180000Z
-SUMMARY:[線上] Roundtable: Sequoia Overview
+SUMMARY:[線上] Roundtable: Data & Applications
 LOCATION:
 URL:https://events.stanford.edu/event/roundtable-sequoia-overview
 DESCRIPTION:https://events.stanford.edu/event/roundtable-sequoia-overview\n

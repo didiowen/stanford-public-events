@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54694490071147@didiowen
+DTSTAMP:20261205T002418Z
+DTSTART:20271118T170000Z
+DTEND:20271118T180000Z
+SUMMARY:[現場] Retirement & Recalls
+LOCATION:
+URL:https://events.stanford.edu/event/retirement-recalls
+DESCRIPTION:https://events.stanford.edu/event/retirement-recalls\n\nRetirem
+ ent & Recalls
+END:VEVENT
+END:VCALENDAR

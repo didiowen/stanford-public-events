@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54694521669216@didiowen
+DTSTAMP:20261205T002418Z
+DTSTART:20270218T170000Z
+DTEND:20270218T170000Z
+SUMMARY:[線上] Roundtable:  Faculty Action Trackers
+LOCATION:
+URL:https://events.stanford.edu/event/roundtable-faculty-action-trackers
+DESCRIPTION:https://events.stanford.edu/event/roundtable-faculty-action-tra
+ ckers\n\nFaculty Action Trackers
+END:VEVENT
+END:VCALENDAR
