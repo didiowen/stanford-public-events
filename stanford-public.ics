@@ -7,22 +7,6 @@ X-WR-CALNAME:Stanford 活動
 X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:stanford-54127760884357@didiowen
-DTSTAMP:20261205T120750Z
-DTSTART:20261206T030000Z
-DTEND:20261206T043000Z
-SUMMARY:[現場] Festival of Lessons & Carols
-LOCATION:Memorial Church
-URL:https://events.stanford.edu/event/lessons_carols
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54127760884357.ics\nhttps://events.stanford.edu/event/less
- ons_carols\n\nAll are welcome to this service of Advent and Christmas read
- ings and music\, based on the famous Lessons and Carols Service held annua
- lly at King's College\, Cambridge. Festive music will be sung by the Memor
- ial Church Choir and the Stanford Chamber Chorale.\n\nDoors open at 6:30 p
- m.
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-54127815708604@didiowen
 DTSTAMP:20261205T120750Z
 DTSTART:20261213T213000Z
@@ -508,7 +492,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-52825366166581@didiowen
-DTSTAMP:20261205T113002Z
+DTSTAMP:20261206T122704Z
 DTSTART:20261211T000000Z
 DTEND:20261211T003000Z
 SUMMARY:[現場] Tour Denning House\, home to Knight-Hennessy Scholars
@@ -532,7 +516,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-52941068362323@didiowen
-DTSTAMP:20261205T113154Z
+DTSTAMP:20261206T122951Z
 DTSTART:20261210T200000Z
 DTEND:20261210T210000Z
 SUMMARY:[現場] Lunchtime Curator Talk | Solid Pictures
@@ -923,27 +907,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  eSpecialties - Otolaryngology (ENT)\, PediatricsProfessions - Audiologist\
  , Fellow/Resident\, Non-Physician\, Physician\, Speech Language Pathologis
  t ObjectivesAt the conclusion
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-53694860306477@didiowen
-DTSTAMP:20261205T114822Z
-DTSTART:20261205T193000Z
-DTEND:20261205T203000Z
-SUMMARY:[現場] Public Tour |  Auguste Rodin
-LOCATION:Cantor Arts Center
-URL:https://events.stanford.edu/event/copy-of-cancelled-public-tour-auguste
- -rodin-565
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/53694860306477.ics\nhttps://events.stanford.edu/event/copy
- -of-cancelled-public-tour-auguste-rodin-565\n\nJoin us for a tour of our i
- ndoor and outdoor Rodin Sculptures! Our collection spans three galleries\,
-  an outdoor sculpture garden\, and features nearly 100 Rodin sculptures es
- sential to telling his story and representing his groundbreaking engagemen
- t with the body.\n\nIMAGE: Auguste Rodin (France\, 1840–1917)\, The Age 
- of Bronze (L’Âge d’airain)\, 1875-1876. Bronze\, cast c. 1920. Gift o
- f the B. Gerald Cantor Collection\, 1983.300\n\nPublic Tours: Fridays and 
- Saturdays at 11:30am \n\nAdmission Info\n\nTours do not require a reservat
- ion and are free of charge.\n\nFirst come\, first served!
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-53694860307502@didiowen
@@ -2669,28 +2632,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
   (General and Thoracic).
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-53737430755527@didiowen
-DTSTAMP:20261205T114942Z
-DTSTART:20261205T210000Z
-DTEND:20261205T220000Z
-SUMMARY:[現場] Public Tour | A Closer Look
-LOCATION:Cantor Arts Center
-URL:https://events.stanford.edu/event/public-tour-a-closer-look
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/53737430755527.ics\nhttps://events.stanford.edu/event/publ
- ic-tour-a-closer-look\n\nDiscover new details\, perspectives\, and connect
- ions with Cantor’s “A Closer Look” tours. Led by a Stanford Student 
- Guide or volunteer Museum Engagement Guide\, each tour focuses on three to
-  four artworks organized around a theme\, providing participants with oppo
- rtunities for contemplation and conversation.\n\nFirst come\, first served
- . Tours do not require a reservation and are free of charge. The tour will
-  last between 45 minutes and an hour\, depending on the flow of conversati
- on! Please check in at the visitor services desk* in the main museum lobby
- .\n\n*If you plan to bring a large group with you (10 people or more)\, pl
- ease notify us one week in advance via this form so we can inform our Guid
- es. Thank you!
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-53737430756552@didiowen
 DTSTAMP:20261205T114942Z
 DTSTART:20261206T210000Z
@@ -4383,28 +4324,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  .\n\n*If you plan to bring a large group with you (10 people or more)\, pl
  ease notify us one week in advance via this form so we can inform our Guid
  es. Thank you!
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-53737452717159@didiowen
-DTSTAMP:20261205T114945Z
-DTSTART:20261205T230000Z
-DTEND:20261206T000000Z
-SUMMARY:[現場] Public Tour | A Closer Look
-LOCATION:Cantor Arts Center
-URL:https://events.stanford.edu/event/copy-of-public-tour-a-closer-look
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/53737452717159.ics\nhttps://events.stanford.edu/event/copy
- -of-public-tour-a-closer-look\n\nDiscover new details\, perspectives\, and
-  connections with Cantor’s “A Closer Look” tours. Led by a Stanford 
- Student Guide or volunteer Museum Engagement Guide\, each tour focuses on 
- three to four artworks organized around a theme\, providing participants w
- ith opportunities for contemplation and conversation.\n\nFirst come\, firs
- t served. Tours do not require a reservation and are free of charge. The t
- our will last between 45 minutes and an hour\, depending on the flow of co
- nversation! Please check in at the visitor services desk* in the main muse
- um lobby.\n\n*If you plan to bring a large group with you (10 people or mo
- re)\, please notify us one week in advance via this form so we can inform 
- our Guides. Thank you!
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-53737452718184@didiowen
@@ -6264,40 +6183,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  ’ honoree.
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-53818815595626@didiowen
-DTSTAMP:20261205T115420Z
-DTSTART:20261205T220000Z
-DTEND:20261205T230000Z
-SUMMARY:[現場] Gallery Conversations | JANE!
-LOCATION:Cantor Arts Center\, Stanford Family Room (122)
-URL:https://events.stanford.edu/event/copy-of-gallery-conversations-jane202
- 627
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/53818815595626.ics\nhttps://events.stanford.edu/event/copy
- -of-gallery-conversations-jane202627\n\nJoin us for casual in-gallery conv
- ersations in our special exhibition\, JANE!\, facilitated by our Museum En
- gagement Guides. Enjoy a spotlight tour focusining on a single object\, fo
- llowed by an open conversation. \n\nCurated by Associate Curator of Europe
- an Art\, Patrick R. Crowley\, JANE! celebrates the aesthetic and affective
-  excesses of Jane Stanford\, the Gilded Age founder and matriarch of Stanf
- ord University. Bringing together precious keepsakes\, souvenirs\, archaeo
- logical detritus\, and spooky messages from beyond the grave\, the exhibit
- ion reveals the campy underside of a familiar biography and perhaps an eve
- n more familiar murder mystery.\n\nFrom her elegant French gowns to a colo
- ssal painting of her jewels\, from the Egyptian artifacts she acquired for
-  her fledgling museum to a container of her beauty cream excavated from he
- r Palo Alto mansion destroyed in the 1906 San Francisco earthquake\, JANE!
-  presents various idiosyncratic artifacts of Stanford lore—many of them 
- shown for the very first time—and very probably for the last.\n\nWe grat
- efully acknowledge lead support for JANE! provided by Pamela and David Hor
- nik. Sustained support generously provided by The C. Diane Christensen Fun
- d for African Art.\n\n---\n\nPublic tours are free for all. Please check i
- n at the visitor services desk* in the main museum lobby.\n\n*If you plan 
- to bring a large group with you (10 people or more)\, please notify us one
-  week in advance via this form so we can inform our Guides. Thank you!\n\n
- IMAGE: Astley D. 
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-53818815596651@didiowen
 DTSTAMP:20261205T115420Z
 DTSTART:20261206T220000Z
@@ -6974,42 +6859,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  ny of us — despite the Bay Area’s contradictions\, pressures\, and con
  stant reinvention — deeply connected to this place? Presented as part of
   the Further Triennial\, this exhibition features works by arti
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-53870838804293@didiowen
-DTSTAMP:20261204T125429Z
-DTSTART:20261205T170000Z
-DTEND:20261205T230000Z
-SUMMARY:[現場] "Tracing Mindfulness Back to Its Sources": T. T. and W. F.
-  Chao Workshop with Bhikkhunī Dhammadinnā and Paul Harrison
-LOCATION:Alumni Center\, McCaw Hall
-URL:https://events.stanford.edu/event/tracing-mindfulness-back-to-its-sourc
- es-t-t-and-w-f-chao-workshop-with-bhikkhuni-dhammadinna-and-paul-harrison
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/53870838804293.ics\nhttps://events.stanford.edu/event/trac
- ing-mindfulness-back-to-its-sources-t-t-and-w-f-chao-workshop-with-bhikkhu
- ni-dhammadinna-and-paul-harrison\n\nThis workshop is a part of the T. T. &
-  W. F. Chao Buddhism and Contemporary Society Series and will explore the 
- early Buddhist sources of mindfulness meditation in theory and in practice
- . Participants will be guided through an examination of the teachings that
-  form the shared inheritance of all later Buddhist traditions and that als
- o inform many contemporary applications. Throughout the day\, we will be l
- ooking into multiple constructs and perspectives on mindfulness and their 
- practical implications\, discovering how theory\, practice\, and their int
- erweaving have continually evolved—shaped by diverse maps and goals of t
- he Buddhist path across time\, through different cultures\, and into prese
- nt-day recontextualizations.\n\n​The workshop will offer participants th
- e opportunity for experiential exploration of the relevant practices toget
- her with an accessible scholarly grounding in the primary textual sources 
- in translation.\n\n​This event is free and open to the public\, and ever
- yone is welcome. However\, because of space limitations\, registration is 
- essential. Registration will close on November 10. Some prior exposure to 
- basic Buddhist or mindfulness teachings and practices is helpful but not a
-  prerequisite for participation.\n\nPlease register here. \n\n​Schedule:
- \n\n​Morning Session\n\n​09:00–09:10 Introduction\n\n​09:10–09:2
- 0 Guided Meditation\n\n​09:20–10:00 The Four Foundations of Mindfulnes
- s (satipaṭṭhāna) in Theory & Practice: An Overview\n\n​10:00–10:3
- 0 Discussion\n\n​10:30–10:45 Short Break\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-53878610016063@didiowen
@@ -7822,25 +7671,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
   music in a relaxed midday setting.﻿\n\nAdmission Information\n\nFree ad
  missionParking permits are required for weekday campus parking. We recomme
  nd downloading the ParkMobile app before arriving.
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-54003482219170@didiowen
-DTSTAMP:20261204T130029Z
-DTSTART:20261205T223000Z
-DTEND:20261206T000000Z
-SUMMARY:[現場] 2026 Holiday Musicale
-LOCATION:Memorial Church
-URL:https://events.stanford.edu/event/holiday-musicale-2026
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54003482219170.ics\nhttps://events.stanford.edu/event/holi
- day-musicale-2026\n報名/票券: https://live.stanford.edu/s/event?EventI
- D=48602\n\nJoin us for an afternoon of beautiful music sure to fill you wi
- th holiday spirit and cheer\, featuring performances by Stanford Philharmo
- nia and the Stanford Early Music Singers.\n\nAdmission Information\n\nGene
- ral – $32 | Seniors (65+) and Non-Stanford Students – $27\nPrice shown
-  reflects total cost including $4 online/phone per-ticket fee.FREE admissi
- on for Stanford University students. One ticket per ID\, available beginni
- ng one hour prior to curtain at the venue.
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54003495284522@didiowen
@@ -8911,20 +8741,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  downloading the ParkMobile app before arriving.
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-54116892109243@didiowen
-DTSTAMP:20261204T130454Z
-DTSTART:20261206T033000Z
-DTEND:20261206T050000Z
-SUMMARY:[現場] Undergraduate Composers Reading Concert
-LOCATION:Braun Music Center\, Campbell Recital Hall
-URL:https://events.stanford.edu/event/undergrad-composers-concert-fall26-2
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54116892109243.ics\nhttps://events.stanford.edu/event/unde
- rgrad-composers-concert-fall26-2\n\nJoin us for a special reading concert 
- featuring new works by Stanford Undergraduate Composers performed by talen
- ted guest artists.\n\nAdmission Information\n\nFree admission
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-54124876661625@didiowen
 DTSTAMP:20261001T152436Z
 DTSTART;VALUE=DATE:20270310
@@ -9070,23 +8886,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  e-ensemble-fall26\n\nThe Stanford Flute Ensemble\, under the direction of 
  Karen Van Dyke\, performs their 2026 Fall concert program.\n\nAdmission In
  formation\n\nFree admission
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-54171618046871@didiowen
-DTSTAMP:20261204T130916Z
-DTSTART:20261206T030000Z
-DTEND:20261206T043000Z
-SUMMARY:[現場] Festival of Lessons & Carols
-LOCATION:Memorial Church
-URL:https://events.stanford.edu/event/lessons-and-carols-2-fall26
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54171618046871.ics\nhttps://events.stanford.edu/event/less
- ons-and-carols-2-fall26\n\nJoin the Stanford Chamber Chorale and the Stanf
- ord Memorial Church Choir for the annual Festival of Lessons and Carols ba
- sed on the service as originally devised at Truro Cathedral\, Cornwall\, i
- n 1880 and subsequently made famous by the services presented at King’s 
- College\, Cambridge. Doors open at 6:30pm.\n\nAdmission Information\n\nFre
- e admission
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54178864866614@didiowen
@@ -10262,20 +10061,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  n\nAdmission Information\n\nFree admission
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-54541198191806@didiowen
-DTSTAMP:20261204T132643Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:[現場] Concert Production Final – MUSIC 106
-LOCATION:Braun Music Center\, Braun Rehearsal Hall
-URL:https://events.stanford.edu/event/concert-production-final-MUSIC106
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54541198191806.ics\nhttps://events.stanford.edu/event/conc
- ert-production-final-MUSIC106\n\nStudents from MUSIC 106 (Concert Producti
- on) set up and present an end-of-quarter concert in Braun Rehearsal Hall.\
- n\nAmission Information\n\nFree admission
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-54541313334256@didiowen
 DTSTAMP:20261130T175051Z
 DTSTART:20270123T033000Z
@@ -11095,23 +10880,8 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  nIn support of improving patient care\, Stanfor
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-54605101093617@didiowen
-DTSTAMP:20261204T133122Z
-DTSTART:20261205T230000Z
-DTEND:20261205T230000Z
-SUMMARY:[現場] Green Library Book Display: Family Sagas
-LOCATION:Hohbach Hall
-URL:https://events.stanford.edu/event/green-library-book-display-family-sag
- as
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54605101093617.ics\nhttps://events.stanford.edu/event/gree
- n-library-book-display-family-sagas\n\nGreen Library's latest book display
-  features books and stories about family sagas. All books are available to
-  check out.
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-54605101096690@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261206T230000Z
 DTEND:20261206T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11126,7 +10896,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101099763@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261207T230000Z
 DTEND:20261207T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11141,7 +10911,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101102836@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261208T230000Z
 DTEND:20261208T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11156,7 +10926,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101104885@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261209T230000Z
 DTEND:20261209T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11171,7 +10941,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101106934@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261210T230000Z
 DTEND:20261210T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11186,7 +10956,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101108983@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261211T230000Z
 DTEND:20261211T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11201,7 +10971,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101111032@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261212T230000Z
 DTEND:20261212T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11216,7 +10986,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101113081@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261213T230000Z
 DTEND:20261213T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11231,7 +11001,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101115130@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261214T230000Z
 DTEND:20261214T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11246,7 +11016,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101117179@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261215T230000Z
 DTEND:20261215T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11261,7 +11031,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101119228@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261216T230000Z
 DTEND:20261216T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11276,7 +11046,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101122301@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261217T230000Z
 DTEND:20261217T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11291,7 +11061,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101124350@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261218T230000Z
 DTEND:20261218T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11306,7 +11076,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101125375@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261219T230000Z
 DTEND:20261219T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11321,7 +11091,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101127424@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261220T230000Z
 DTEND:20261220T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11336,7 +11106,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101129473@didiowen
-DTSTAMP:20261204T133122Z
+DTSTAMP:20261205T123106Z
 DTSTART:20261221T230000Z
 DTEND:20261221T230000Z
 SUMMARY:[現場] Green Library Book Display: Family Sagas
@@ -11565,7 +11335,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54656389823863@didiowen
-DTSTAMP:20261204T133303Z
+DTSTAMP:20261205T123237Z
 DTSTART:20261207T033000Z
 DTEND:20261207T053000Z
 SUMMARY:[現場] Matthew Welch: New Works by Stanford Graduate Composers
@@ -11626,7 +11396,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54658531822968@didiowen
-DTSTAMP:20261204T133324Z
+DTSTAMP:20261205T123300Z
 DTSTART:20261210T200000Z
 DTEND:20261210T200000Z
 SUMMARY:[現場] The Laws of the Buddha and the Laws of the Land: Buddhism\
@@ -11841,7 +11611,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54685080818076@didiowen
-DTSTAMP:20261203T225423Z
+DTSTAMP:20261205T123528Z
 DTSTART:20261214T200000Z
 DTEND:20261214T210000Z
 SUMMARY:[混合] Annie Liang | AI and the Production of Ideas
