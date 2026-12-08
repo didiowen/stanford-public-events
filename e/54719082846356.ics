@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54719082846356@didiowen
+DTSTAMP:20261207T211749Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+SUMMARY:[現場] K-Pop’s New Era: Meet-and-Greet with B.OVE and BEGRITZ V
+ irtual Concert
+LOCATION:Knight Building\, 102
+URL:https://events.stanford.edu/event/k-pops-new-era-meet-and-greet-with-bo
+ ve-and-begritz-virtual-concert
+DESCRIPTION:https://events.stanford.edu/event/k-pops-new-era-meet-and-greet
+ -with-bove-and-begritz-virtual-concert\n報名/票券: https://luma.com/9m
+ 71fly2\n\nJoin us for a meet-and-greet with new K-pop idol group B.OVE fro
+ m B.Wave Entertainment (produced by former Blackpink producer-songwriter R
+ .Tee)\, who are performing the halftime show at the Syracuse vs. Stanford 
+ women’s basketball game later in the evening.  A limited number of game 
+ tickets will be available free for attendees.\n\nAfter B.OVE departs for t
+ heir pre-game soundcheck\, Korean food will be served\, and at 5:15pm virt
+ ual boy group BEGRITZ is scheduled to stream a mini-concert straight out o
+ f Seoul. In tandem with our viewing party\, global fandom can join online 
+ for this cutting-edge performance at the intersection of AI\, real-time mo
+ tion capture with 3D rendering\, and computational law (dynamic physics si
+ mulation as found in gaming environments).\n\nThe event concludes with net
+ working. Prof. Dafna Zur (Professor in the Department of East Asian Langua
+ ges and Cultures) will discuss her vision for the Korea Program’s future
+  projects as well as opportunities for alumni and students.  Lab Head Stev
+ en Nam will introduce the Stanford Entertech & AI Lab\,  a part of CodeX -
+  The Stanford Center for Legal Informatics.  \n\nPlease RSVP here.\n\n \n\
+ nAbout the artists:\n\nB.OVE\n\nComposed of members from Korea\, Japan\, a
+ nd Thailand—Yui\, Eunseo\, Taeyun\, Kyra\, Mio\, Gimin\, Jooeun\, and He
+ eyeon—K-pop girl group B.OVE is the latest project of B.Wave Entertainme
+ nt and part of a new wave of music artists experimenting with emerging tec
+ hnologies. Following their halftime show performance for the Syracus
+END:VEVENT
+END:VCALENDAR

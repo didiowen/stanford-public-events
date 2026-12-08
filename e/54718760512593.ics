@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54718760512593@didiowen
+DTSTAMP:20261207T182427Z
+DTSTART:20270305T170000Z
+DTEND:20270306T020000Z
+SUMMARY:[現場] 2027 UC Berkeley–Stanford African Studies Graduate Confe
+ rence
+LOCATION:Building 80\, Room 102\, 202
+URL:https://events.stanford.edu/event/2027-uc-berkeleystanford-african-stud
+ ies-graduate-conference
+DESCRIPTION:https://events.stanford.edu/event/2027-uc-berkeleystanford-afri
+ can-studies-graduate-conference\n報名/票券: https://docs.google.com/fo
+ rms/d/e/1FAIpQLSdrq_f-EhHcrXpZr3l1QdEH0n4k-wDpYL6wJe8qcyHhQ-Hvug/viewform\
+ n\nThe 2027 UC Berkeley–Stanford African Studies Graduate Conference\, t
+ hemed The Fabric of the Everyday in Africa: Agency\, Pluralism\, and Lived
+  Realities\, brings together graduate scholars to examine how people acros
+ s the continent make meaning\, exercise agency\, and navigate diverse soci
+ al worlds.\n\nPresentations will feature research on everyday practices an
+ d how they intersect with political\, economic\, religious\, and cultural 
+ structures. Drawing on history\, anthropology\, sociology\, literature\, p
+ olitical science\, and related fields\, the program will include comparati
+ ve studies and research grounded in specific communities. These presentati
+ ons will highlight voices and practices often overlooked in broader narrat
+ ives about Africa.\n\nThe program will include panel presentations\, round
+ table discussions\, and opportunities for peer feedback and scholarly exch
+ ange. Saheed Aderinto of Florida International University will deliver the
+  keynote address. Co-hosted by UC Berkeley and Stanford\, the conference o
+ ffers scholars a space to share work in progress\, refine their arguments\
+ , and build connections across disciplines.
+END:VEVENT
+END:VCALENDAR

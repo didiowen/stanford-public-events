@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54720068572660@didiowen
+DTSTAMP:20261207T215443Z
+DTSTART:20270203T200000Z
+DTEND:20270203T210000Z
+SUMMARY:[混合] Lunch Club Series | A Multidisciplinary Scientific Diving 
+ Assessment of the Henrietta Marie Wreck Site\, Key West\, Florida
+LOCATION:Building 500\, Archaeology Center\, 106
+URL:https://events.stanford.edu/event/lunch-club-series-a-multidisciplinary
+ -scientific-diving-assessment-of-the-henrietta-marie-wreck-site-key-west-f
+ lorida
+DESCRIPTION:https://events.stanford.edu/event/lunch-club-series-a-multidisc
+ iplinary-scientific-diving-assessment-of-the-henrietta-marie-wreck-site-ke
+ y-west-florida\n線上連結: https://stanford.zoom.us/webinar/register/WN
+ _u4woNHUVTNODYim4VhZpmg\n\nLunch Club provides affiliates of the Stanford 
+ Archaeology Center with a community-oriented forum for engagement with cur
+ rent issues in archaeology. On Jan 13\, 2027\, we will host Jay Haigler fr
+ om the Society of Black Archaeologists.\n\nAbstract:\n\n1700\, the slave s
+ hip Henrietta Marie sank off Key West. In May 2026\, a multidisciplinary s
+ cientific dive team returned. Registered archaeologist Jay V. Haigler show
+ s how archaeology\, biology\, and anthropology came together in one dive p
+ lan\, and how memory\, grief\, and breath are reshaping scientific diving 
+ at sites of enslavement.
+END:VEVENT
+END:VCALENDAR

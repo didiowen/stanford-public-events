@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54720237907242@didiowen
+DTSTAMP:20261207T222429Z
+DTSTART:20270126T190000Z
+DTEND:20270126T200000Z
+SUMMARY:[混合] How to Be More Effective with AI Tools While Coding
+LOCATION:Green Library\, Silicon Valley Archives Conference Room (125)
+URL:https://events.stanford.edu/event/how-to-be-more-effective-with-ai-tool
+ s-while-coding-20270126
+DESCRIPTION:https://events.stanford.edu/event/how-to-be-more-effective-with
+ -ai-tools-while-coding-20270126\n報名/票券: https://appointments.libra
+ ry.stanford.edu/event/18178638\n\nDate and Time: 11AM–12PM\, Tuesday\, J
+ anuary 26\, 2026Location: Silicon Valley Archives Conference Room (125)\, 
+ Green Library & Virtual (zoom link provided upon registration)Instructor: 
+ Peter Mangiafico (Software Engineer and Product Manager\, Digital Library 
+ Systems and Services)This workshop is for coders and researchers intereste
+ d in using AI tools to become more efficient in their current work and tas
+ ks outside their area of expertise.  After a brief overview of LLMs\, we w
+ ill discuss general tips for coding using AI.  Next\, we will work with an
+  example coding task that processes data using a public API to explore var
+ ious AI coding tools\, including: \n\nA chatbot interface via Stanford AI 
+ Playground\, e.g. like ChatGPT or ClaudeGitHub Copilot integrated into a c
+ ode editorA command line interface (cli) via Gemini CLIPlease register to 
+ attend. Registration is exclusively open to current Stanford affiliates an
+ d will be offered on a first-come\, first-served basis. For those attendin
+ g the in-person event\, please bring your Stanford ID card or mobile ID to
+  enter the library. Virtual attendees will receive a Zoom link upon regist
+ ration.
+END:VEVENT
+END:VCALENDAR

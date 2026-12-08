@@ -4,7 +4,7 @@ PRODID:-//didiowen//stanford-public-events//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mine-54567995742374@didiowen
-DTSTAMP:20261120T173116Z
+DTSTAMP:20261207T233359Z
 DTSTART:20261225T000000Z
 DTEND:20261225T010000Z
 SUMMARY:[現場] Ecumenical Christmas Eve Family Service
@@ -14,10 +14,15 @@ URL:https://events.stanford.edu/event/ecumenical-christmas-eve-family-servi
 DESCRIPTION:https://events.stanford.edu/event/ecumenical-christmas-eve-fami
  ly-service\n\nJoin us at Stanford Memorial Church for a festive\, family-f
  riendly Christmas Eve service for all ages!\n\nThe service will feature th
- e Crystal Children’s Choir\, under the direction of Karl Chang.\n\nAtten
- dees are encouraged to bring new\, unwrapped toys and books to be donated 
- to local children in need.\n\nAdmission is free\, and seating is available
-  on a first-come\, first-served basis. Doors open at 3:15 p.m.\, and the s
- ervice begins at 4:00 p.m.
+ e Crystal Children’s Choir\, under the direction of Karl Chang.\n\nAdmis
+ sion is free\, and seating is available on a first-come\, first-served bas
+ is. All are welcome!\nDoors open at 3:15 p.m.\, and the service begins at 
+ 4:00 p.m.\n\nTOY AND BOOK DONATIONS\nIf you are able\, please bring new\, 
+ unwrapped toys and books to be distributed to local children at a communit
+ y event hosted by St. Athanasius Church in Mountain View.\n\nDONATIONS AND
+  GIVING\nOffering boxes for cash donations will be available.\nCash donati
+ ons collected during the worship service will be distributed to local char
+ ities\, including the Ecumenical Hunger Program\, Peninsula HealthCare Con
+ nection\, WeHOPE\, and LifeMoves.
 END:VEVENT
 END:VCALENDAR

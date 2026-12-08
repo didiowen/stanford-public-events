@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54720273381354@didiowen
+DTSTAMP:20261207T222706Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:[線上] Artificial Intelligence: Principles and Techniques
+LOCATION:
+URL:https://events.stanford.edu/event/artificial-intelligence-principles-an
+ d-techniques
+DESCRIPTION:https://events.stanford.edu/event/artificial-intelligence-princ
+ iples-and-techniques\n報名/票券: https://online.stanford.edu/courses/x
+ cs221-artificial-intelligence-principles-and-techniques\n\nArtificial Inte
+ lligence (AI) applications are embedded in products and services across ne
+ arly every industry\, from search engines to speech recognition\, medical 
+ devices to financial services\, and even in toys. In this course\, you wil
+ l gain a broad understanding of the modern AI landscape. You will also lea
+ rn how machines can engage in problem-solving\, reasoning\, learning\, and
+  interaction\, and you’ll apply your knowledge as you design\, test\, an
+ d implement new algorithms. This course begins January 25\, 2027\, and end
+ s April 4\, 2027.
+END:VEVENT
+END:VCALENDAR

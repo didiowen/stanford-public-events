@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54684103157923@didiowen
+DTSTAMP:20261207T171133Z
+DTSTART:20270205T023000Z
+DTEND:20270205T023000Z
+SUMMARY:[現場] Film Screening: “Persepolis\, A Persian Perspective: Tur
+ quoise Sky”
+LOCATION:In person at Stanford
+URL:https://events.stanford.edu/event/film-screening-an-episode-of-persepol
+ is-a-persian-perspective-turquoise-sky
+DESCRIPTION:https://events.stanford.edu/event/film-screening-an-episode-of-
+ persepolis-a-persian-perspective-turquoise-sky\n報名/票券: https://for
+ ms.gle/tYqHQwT2gaAAzogx9\n\n“Persepolis: A Persian Perspective” is a f
+ our part documentary about the discovery of Persepolis and how it changed 
+ the understanding of the ancient world. Join us for a screening of episode
+  three\, “Turquoise Sky\,” and a virtual conversation with the filmmak
+ er Hossein Karimpouri.\n\n“Turquoise Sky” tells the story of Mary Hell
+ en Warden\, the American aerial enthusiast\, who traveled to Iran in 1935 
+ and met and fell in love with Erick Schmidt\, a German archaeologist who l
+ ed the second excavation of Persepolis. Between 1935 and 1936\, they flew 
+ over the ruins of Persepolis and 437 cities\, ancient hills\, mountains\, 
+ and sites in Persia\, and took the first aerial footage of Persepolis from
+  her biplane (inscribed with “Friend of Iran” on the fuselage). Schmid
+ t later published the photos in the book “Flight Over the Ancient Cities
+  of Iran” and dedicated it to the memory of Warden\, who died while preg
+ nant on a ship home to the U.S.\n\nThis project was shaped by a never-befo
+ re-seen archive donated to the University of Pennsylvania by the Warden fa
+ mily.\n\n\n\nHossein Karimpouri (joining via Zoom) is a documentary filmma
+ ker and producer from Shiraz whose work explores Iranian history and cultu
+ re. His early films examined Zoroastrian rituals in Yazd and Qajar-era art
+ . He began his career in Iranian television and collaborated with Dutch an
+ d Japanese broadcasters based in Iran.\n\nHis documentary Sivand\, Khaak\,
+  Roya (Sivand\, Soil\, Dream)\, broadcast by BBC Persian\, follows archaeo
+ logists excavating an
+END:VEVENT
+END:VCALENDAR
