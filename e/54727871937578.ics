@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54727871937578@didiowen
+DTSTAMP:20261208T185441Z
+DTSTART:20270308T033000Z
+DTEND:20270308T050000Z
+SUMMARY:[現場] Jazz Piano Recital: Students of Murray Low
+LOCATION:Braun Music Center\, Campbell Recital Hall
+URL:https://events.stanford.edu/event/jazz-piano-recital-win2027
+DESCRIPTION:https://events.stanford.edu/event/jazz-piano-recital-win2027\n\
+ nJoin us for a special recital featuring the students of Murray Low at Sta
+ nford University. Talented and enthusiastic young jazz pianists will be sh
+ owcased in a jazz trio format. Both traditional and contemporary jazz repe
+ rtoire will be included in the program.\n\nAdmission Information\n\nFree a
+ dmission
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54729923516410@didiowen
+DTSTAMP:20261209T005425Z
+DTSTART:20270307T033000Z
+DTEND:20270307T050000Z
+SUMMARY:[現場] Stanford Afro-Latin Jazz Ensemble
+LOCATION:Dinkelspiel Auditorium
+URL:https://events.stanford.edu/event/salje-win2027
+DESCRIPTION:https://events.stanford.edu/event/salje-win2027\n\nThe acclaime
+ d Stanford Afro-Latin Jazz Ensemble presents an evening concert in Dinkels
+ piel Auditorium\, featuring music that spans all facets of the jazz idiom.
+ \n\nEstablished in 2008 by Grammy-nominated pianist Murray Low\, the ensem
+ ble has emerged as one of the premier academic performing groups of its ki
+ nd. As prior recipients of a prestigious SiCA (Stanford Institute for Crea
+ tivity and the Arts) grant\, SALJE has been afforded the opportunity to co
+ llaborate with several luminaries in the field of Afro-Latin music that ha
+ ve helped to elevate the ensemble's performance acumen\, as well as aid in
+  establishing Stanford as a vital West Coast center for Afro-Latin Jazz.\n
+ \nAdmission Information\nTickets on sale soon!\n\nGeneral – $32 | Senior
+ s (65+) and Non-Stanford Students – $27\nPrice shown reflects total cost
+  including $4 online/phone per-ticket fee.FREE admission for Stanford Univ
+ ersity students. One ticket per ID\, available beginning one hour prior to
+  curtain at the venue.
+END:VEVENT
+END:VCALENDAR

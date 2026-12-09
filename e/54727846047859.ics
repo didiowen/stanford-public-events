@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54727846047859@didiowen
+DTSTAMP:20261208T185425Z
+DTSTART:20270307T033000Z
+DTEND:20270307T050000Z
+SUMMARY:[現場] Stanford Flute Ensemble
+LOCATION:Braun Music Center\, Campbell Recital Hall
+URL:https://events.stanford.edu/event/flute-ensemble-win2027
+DESCRIPTION:https://events.stanford.edu/event/flute-ensemble-win2027\n\nThe
+  Stanford Flute Ensemble\, under the direction of Karen Van Dyke\, perform
+ s their 2027 Winter concert program.\n\nAdmission Information\n\nFree admi
+ ssion
+END:VEVENT
+END:VCALENDAR

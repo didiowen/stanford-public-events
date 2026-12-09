@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54728088119280@didiowen
+DTSTAMP:20261208T195458Z
+DTSTART:20270225T033000Z
+DTEND:20270225T050000Z
+SUMMARY:[現場] Shenson Recital Series: Rihab Chaieb\, mezzo-soprano
+LOCATION:Bing Concert Hall
+URL:https://events.stanford.edu/event/shenson-recital-series-rihab-chaieb
+DESCRIPTION:https://events.stanford.edu/event/shenson-recital-series-rihab-
+ chaieb\n報名/票券: https://live.stanford.edu/s/event?EventID=34801\n\n
+ Tunisian Canadian mezzo-soprano Rihab Chaieb is joined by pianist Ammiel B
+ ushakevitz for a recital exploring the themes of wandering\, immigration\,
+  and belonging with songs in English\, French\, Czech\, Spanish\, and Arab
+ ic. A growing voice in opera and concert\, Chaieb was a member of the Metr
+ opolitan Opera’s Lindemann Young Artist Program\, and has since made maj
+ or debuts at The Met\, BBC Proms\, Glyndebourne\, Houston Grand Opera\, LA
+  Phil\, and with the Philadelphia Orchestra at Carnegie Hall.\n\nThe Shens
+ on Recital Series is generously funded by the Drs. Ben and A. Jess Shenson
+  Fund at Stanford University.\n\nAdmission Information\n\nTickets: $16.00 
+ – $82.08
+END:VEVENT
+END:VCALENDAR

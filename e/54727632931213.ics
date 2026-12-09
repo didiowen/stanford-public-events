@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54727632931213@didiowen
+DTSTAMP:20261208T182433Z
+DTSTART:20270205T213000Z
+DTEND:20270206T003000Z
+SUMMARY:[現場] Cabaret Masterclass with Brandon James Gwinn
+LOCATION:Dinkelspiel Auditorium
+URL:https://events.stanford.edu/event/cabaret-masterclass-brandon-james-gwi
+ nn
+DESCRIPTION:https://events.stanford.edu/event/cabaret-masterclass-brandon-j
+ ames-gwinn\n\nPrior to his performances at Bing Studio on Saturday\, Febru
+ ary 6\, join New York cabaret artist Brandon James Gwinn as he leads a uni
+ que workshop in applying musical theatre technique towards cabaret perform
+ ance. All are welcome to attend! \n\nEight student singers will be selecte
+ d by audition to receive individual coaching during the masterclass and pe
+ rform in one of the two Saturday shows. Students can submit auditions at t
+ his link.\n\nAdmission Information\n\nFree admissionPlease RSVP here.
+END:VEVENT
+END:VCALENDAR

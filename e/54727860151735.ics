@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54727860151735@didiowen
+DTSTAMP:20261208T185428Z
+DTSTART:20270307T223000Z
+DTEND:20270308T000000Z
+SUMMARY:[現場] The Voice Studio of Kathryne Jennings – Sing On!
+LOCATION:Braun Music Center\, Campbell Recital Hall
+URL:https://events.stanford.edu/event/sing-on-win2027
+DESCRIPTION:https://events.stanford.edu/event/sing-on-win2027\n\nJoin us fo
+ r an afternoon of vocal music featuring students from the studio of Kathry
+ ne Jennings as they present a diverse program spanning classical art songs
+ \, operatic arias\, and show-stopping musical theater favorites.\n\nAdmiss
+ ion Information\n\nFree admission
+END:VEVENT
+END:VCALENDAR

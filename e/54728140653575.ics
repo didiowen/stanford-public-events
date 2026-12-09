@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54728140653575@didiowen
+DTSTAMP:20261208T195500Z
+DTSTART:20270125T203000Z
+DTEND:20270125T213000Z
+SUMMARY:[混合] eWEAR Seminar: Physical AI for Wearables
+LOCATION:Y2E2 Building\, 300
+URL:https://events.stanford.edu/event/ewear-seminar-physical-ai-for-wearabl
+ es
+DESCRIPTION:https://events.stanford.edu/event/ewear-seminar-physical-ai-for
+ -wearables\n線上連結: https://stanford.zoom.us/webinar/register/341796
+ 7584835/WN_e9nQcdc_T7CWCZ92nqVwTw\n報名/票券: https://stanford.zoom.us
+ /webinar/register/3417967584835/WN_e9nQcdc_T7CWCZ92nqVwTw\n\n“Wearable S
+ ystems for Human Motion Tracking and Prediction”\n\nSpeaker: Max Burns\,
+  PhD Candidate in Mechanical Engineering\, Stanford University\n\nAbstract
+ : Understanding the full state of a user’s body is crucial for lower-lim
+ b exoskeleton control\, but most systems are unable to leave the lab envir
+ onment. Long-term motion tracking in real-life scenarios is a fundamental 
+ gap\, presenting a significant barrier to further development of intellige
+ nt assistive robots. In our work\, we develop sensors for robust\, drift-f
+ ree human motion tracking using cameras and inertial sensors inside body-m
+ ounted modules. We also use a set of smart glasses to predict future user 
+ motion with custom large models\, aiming to build an understanding of the 
+ value of different forms of context. These predictions will soon be used f
+ or real-time exoskeleton control\, using a full description of the user’
+ s body state to better anticipate changes in their gait or activity.\n\n \
+ n\n“Reimagining the Human-Machine Interface: AI-Integrated Smart Glasses
+  Powered by Advanced Sensors”\n\nSpeaker: Omar Abed\, CTO\, TDK InvenSen
+ se\n\nAbstract: Coming Soon.
+END:VEVENT
+END:VCALENDAR

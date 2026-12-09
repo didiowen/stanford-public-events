@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54728120322651@didiowen
+DTSTAMP:20261208T195459Z
+DTSTART:20270226T003000Z
+DTEND:20270226T020000Z
+SUMMARY:[現場] Vocal Masterclass with Rihab Chaieb\, mezzo-soprano
+LOCATION:Bing Concert Hall
+URL:https://events.stanford.edu/event/vocal-masterclass-rihab-chaieb
+DESCRIPTION:https://events.stanford.edu/event/vocal-masterclass-rihab-chaie
+ b\n\nFollowing her Shenson Recital Series performance on Wednesday\, Rihab
+  Chaieb (mezzo-soprano) presents an afternoon masterclass alongside studen
+ ts from Stanford's vocal studies program.\n\nAdmission Information\n\nFree
+  admissionPlease RSVP here.
+END:VEVENT
+END:VCALENDAR

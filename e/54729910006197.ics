@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54729910006197@didiowen
+DTSTAMP:20261209T002419Z
+DTSTART:20270306T033000Z
+DTEND:20270306T050000Z
+SUMMARY:[現場] Stanford Symphony Orchestra & Stanford Symphonic Chorus
+LOCATION:Bing Concert Hall
+URL:https://events.stanford.edu/event/sso-ssc-win2027-1
+DESCRIPTION:https://events.stanford.edu/event/sso-ssc-win2027-1\n\nThe Stan
+ ford Symphony Orchestra\, conducted by Paul Phillips\, and the Stanford Sy
+ mphonic Chorus\, under the direction of Stephen M. Sano\, come together to
+  perform a joint concert from the main stage of Bing Concert Hall.\n\nProg
+ ram\n\nGrazyna Bacewicz – Variations for OrchestraJohannes Brahms – Ge
+ sang der Parzen (Song of the Fates)\, Op. 89Ludwig van Beethoven – Symph
+ ony No. 9 in D Minor\, Op. 125Admission Information\nTickets on sale soon!
+ \n\nGeneral – $37 | Seniors (65+) and Non-Stanford Students – $32\nPri
+ ce shown reflects total cost including $4 online/phone per-ticket fee.FREE
+  admission for Stanford University students. One ticket per ID\, available
+  beginning one hour prior to curtain at the venue.
+END:VEVENT
+END:VCALENDAR

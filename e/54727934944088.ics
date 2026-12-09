@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54727934944088@didiowen
+DTSTAMP:20261208T192426Z
+DTSTART:20270316T023000Z
+DTEND:20270316T040000Z
+SUMMARY:[現場] Chamber Music Showcase 1
+LOCATION:Braun Music Center\, Campbell Recital Hall
+URL:https://events.stanford.edu/event/chamber-showcase-win2027-1
+DESCRIPTION:https://events.stanford.edu/event/chamber-showcase-win2027-1\n\
+ nSelect student ensembles from the Stanford Chamber Music Program perform 
+ in this end-of-quarter showcase.\n\nAdmission Information\n\nFree admissio
+ n
+END:VEVENT
+END:VCALENDAR

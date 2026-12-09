@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54729869934615@didiowen
+DTSTAMP:20261209T002418Z
+DTSTART:20270304T033000Z
+DTEND:20270304T050000Z
+SUMMARY:[混合] University Singers
+LOCATION:Bing Concert Hall
+URL:https://events.stanford.edu/event/university-singers-win2027
+DESCRIPTION:https://events.stanford.edu/event/university-singers-win2027\n
+ 線上連結: https://music.stanford.edu/university_singers_live\n\nThe St
+ anford University Singers\, under the direction of Robert Huw Morgan\, inv
+ ite you to join them for their 2027 Winter Concert in Bing Concert Hall.\n
+ \nAdmission Information\nTickets on sale soon!\n\nGeneral – $37 | Senior
+ s (65+) and Non-Stanford Students – $32\nPrice shown reflects total cost
+  including $4 online/phone per-ticket fee.FREE admission for Stanford Univ
+ ersity students. One ticket per ID\, available beginning one hour prior to
+  curtain at the venue.This event will be livestreamed.
+END:VEVENT
+END:VCALENDAR

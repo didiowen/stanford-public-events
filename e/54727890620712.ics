@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54727890620712@didiowen
+DTSTAMP:20261208T192425Z
+DTSTART:20270311T033000Z
+DTEND:20270311T050000Z
+SUMMARY:[混合] Early Music Singers – African Connections
+LOCATION:Memorial Church
+URL:https://events.stanford.edu/event/early-music-singers-african-connectio
+ ns
+DESCRIPTION:https://events.stanford.edu/event/early-music-singers-african-c
+ onnections\n線上連結: https://music.stanford.edu/early_music_singers_l
+ ive\n\nThe Stanford Early Music Singers present "African Connections\," an
+  exploration of the musical connections between Africa and the Iberian Pen
+ insula during the Renaissance. The program juxtaposes Renaissance polyphon
+ y sung in Angola under Portuguese colonial rule with selected motets of Vi
+ cente Lusitano\, known as the first published composer of African descent.
+ \n\nAdmission Information\n\nFree admissionThis event will be livestreamed
+ .Photo by Stephen M. Sano
+END:VEVENT
+END:VCALENDAR

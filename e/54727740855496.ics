@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54727740855496@didiowen
+DTSTAMP:20261208T185422Z
+DTSTART:20270213T180000Z
+DTEND:20270213T193000Z
+SUMMARY:[現場] Flute Masterclass with Leone Buyse
+LOCATION:Braun Music Center\, Campbell Recital Hall
+URL:https://events.stanford.edu/event/flute-masterclass-leone-buyse
+DESCRIPTION:https://events.stanford.edu/event/flute-masterclass-leone-buyse
+ \n\nVisiting flutist Leone Buyse hosts a masterclass with Stanford flute s
+ tudents. This event is free and open to the public.\n\nAdmission Informati
+ on\n\nFree admission
+END:VEVENT
+END:VCALENDAR

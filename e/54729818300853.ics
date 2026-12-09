@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54729818300853@didiowen
+DTSTAMP:20261209T002418Z
+DTSTART:20270228T040000Z
+DTEND:20270228T053000Z
+SUMMARY:[混合] Stanford Chamber Chorale: Elements
+LOCATION:Memorial Church
+URL:https://events.stanford.edu/event/chamber-chorale-win2027
+DESCRIPTION:https://events.stanford.edu/event/chamber-chorale-win2027\n線
+ 上連結: https://music.stanford.edu/chamber_chorale_live\n\nJoin the Sta
+ nford Chamber Chorale\, under the direction of Stephen M. Sano\, for an ev
+ ening of choral repertoire celebrating the earth\, water\, wind\, fire\, a
+ nd our place in nature. Featured composers include Samuel Barber\, Frank T
+ icheli\, Ivo Antognini\, and more.\n\nAdmission Information\nTickets on sa
+ le soon!\n\nGeneral – $32 | Seniors (65+) and Non-Stanford Students – 
+ $27\nPrice shown reflects total cost including $4 online/phone per-ticket 
+ fee.FREE admission for Stanford University students. One ticket per ID\, a
+ vailable beginning one hour prior to curtain at the venue.This event will 
+ be livestreamed.
+END:VEVENT
+END:VCALENDAR
