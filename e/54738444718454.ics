@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54738444718454@didiowen
+DTSTAMP:20261209T235431Z
+DTSTART:20270127T010000Z
+DTEND:20270127T030000Z
+SUMMARY:[現場] Displaced Modernisms Film Screening: The Zone of Interest
+LOCATION:Building 260\, Pigott Hall\, Rm. 252
+URL:https://events.stanford.edu/event/displaced-modernisms-film-screening-t
+ he-zone-of-interest
+DESCRIPTION:https://events.stanford.edu/event/displaced-modernisms-film-scr
+ eening-the-zone-of-interest\n\nPlease join us for a film screening of The 
+ Zone of Interest.\n\nOrganized by the Displaced Modernisms reading group a
+ nd Professor Ilchuk in collaboration with her Winter 2027 course\, Memory 
+ Matters\n\nSponsored by the Department of Slavic Languages and Literatures
+ .
+END:VEVENT
+END:VCALENDAR

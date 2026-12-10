@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54736132641350@didiowen
+DTSTAMP:20261209T172435Z
+DTSTART:20270520T160000Z
+DTEND:20270520T170000Z
+SUMMARY:[線上] Roundtable: Lifecycle of Actions
+LOCATION:
+URL:https://events.stanford.edu/event/roundtable-lifecycle-of-actions
+DESCRIPTION:https://events.stanford.edu/event/roundtable-lifecycle-of-actio
+ ns\n\nRoundtable: Lifecycle of Actions
+END:VEVENT
+END:VCALENDAR
