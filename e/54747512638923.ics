@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54747512638923@didiowen
+DTSTAMP:20261211T002424Z
+DTSTART:20270224T200000Z
+DTEND:20270225T004500Z
+SUMMARY:[現場] 2027 Clinical Trial Bootcamp
+LOCATION:Simonyi Conference Center\, CoDa\, W450
+URL:https://events.stanford.edu/event/2027-clinical-trial-bootcamp
+DESCRIPTION:https://events.stanford.edu/event/2027-clinical-trial-bootcamp\
+ n報名/票券: https://docs.google.com/forms/d/e/1FAIpQLScOTJ5se9AvAh_bTv
+ cGHLIJI5AOTrkzBSM1PmVjSVxkj4OY8g/viewform?usp=header\n\nAnatomy of a Clini
+ cal Trial: A Behind-the Scenes Look at Next-Gen Cell Therapy\n\nStanford A
+ lpha Clinic's Education Working Group is pleased to present the Third Annu
+ al Clinical Trial Bootcamp.\n\nBy the end of the bootcamp\, participants w
+ ill be able to:\n\nDescribe the pathway from laboratory discovery to first
+  patient in a cell therapy trial\, using the first Allo-CAR-Transplant tri
+ al at Stanford as a case study.Explain the regulatory and manufacturing re
+ quirements that support an Investigational New Drug (IND) application.Iden
+ tify the essential components of a clinical trial protocol and the team re
+ sponsible for developing it.Outline strategies for budget development\, id
+ entifying funding sources and strengthening grant applications.Summarize t
+ he approvals and resources required to activate a clinical trial at an aca
+ demic medical center.This bootcamp is designed for gene and cell therapy r
+ esearchers\, fellows\, postdocs\, nurses and nurse practitioners\, and cli
+ nical research staff. Anyone with a keen interest in translational science
+  is welcome.\n\nCheck out our previous events here as some information may
+  be referenced. \n\nPlease reach out to alphaclinic@stanford.edu with any 
+ questions.
+END:VEVENT
+END:VCALENDAR

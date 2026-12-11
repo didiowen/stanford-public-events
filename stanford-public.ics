@@ -8,7 +8,7 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:stanford-54127815708604@didiowen
-DTSTAMP:20261210T112920Z
+DTSTAMP:20261210T185425Z
 DTSTART:20261213T213000Z
 DTEND:20261213T223000Z
 SUMMARY:[現場] Robert Huw Morgan: Holiday Organ Concert
@@ -489,65 +489,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  n of Stephen M. Sano\, presents an informal 45-minute concert for family a
  nd friends visiting campus for Commencement. Congratulations to the gradua
  tes of 2026!\n\nAdmission Information\n\nFree admission.
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-52825366166581@didiowen
-DTSTAMP:20261209T110817Z
-DTSTART:20261211T000000Z
-DTEND:20261211T003000Z
-SUMMARY:[現場] Tour Denning House\, home to Knight-Hennessy Scholars
-LOCATION:Denning House
-URL:https://events.stanford.edu/event/copy-of-fulltour-denning-house-home-t
- o-knight-hennessy-scholars-8294
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/52825366166581.ics\nhttps://events.stanford.edu/event/copy
- -of-fulltour-denning-house-home-to-knight-hennessy-scholars-8294\n\nJoin a
-  free tour of Denning House and explore its treehouse-inspired architectur
- e and art collection.\n\nBuilt in 2018 specifically to house Knight-Hennes
- sy Scholars\, Denning House provides an inspiring venue for scholars\, sta
- ff\, and visitors\, and a magnificent setting for art. A gift from Roberta
-  Bowman Denning\, '75\, MBA '78\, and Steve Denning\, MBA '78\, made the b
- uilding possible. Read more about Denning House in Stanford News.\n\nTour 
- size is limited. Registration is required to attend a tour of Denning Hous
- e.\n\nNote: Most parking at Stanford is free of charge after 4 pm. Denning
-  House is in box J6 on the Stanford Parking Map. Please see Stanford Parki
- ng for more information on visitor parking at Stanford. Tours last approxi
- mately 30 minutes.
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-52941068362323@didiowen
-DTSTAMP:20261209T110923Z
-DTSTART:20261210T200000Z
-DTEND:20261210T210000Z
-SUMMARY:[現場] Lunchtime Curator Talk | Solid Pictures
-LOCATION:Cantor Arts Center\, Pigott Family Gallery (142)
-URL:https://events.stanford.edu/event/copy-of-lunchtime-curator-talk-solid-
- pictures
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/52941068362323.ics\nhttps://events.stanford.edu/event/copy
- -of-lunchtime-curator-talk-solid-pictures\n報名/票券: https://thethird
- place.is/event/solidpictures1210\n\n​Join Patrick R. Crowley\, Associate
-  Curator of European Art\, on this special highlights tour of Solid Pictur
- es.\n\nBefore 3D printing\, there was photosculpture. Curated by Patrick R
- . Crowley\, Associate Curator of European Art\, Solid Pictures is the firs
- t major exhibition to explore these largely overlooked objects first conce
- ived in 1859 by the twenty-nine-year-old French artist and inventor Franç
- ois Willème. Employing projection technologies and mechanical instruments
- \, Willème and his team of operators translated photographic negatives in
- to solid figures across a variety of media\, aiming to create affordable p
- ortrait sculpture for the burgeoning middle class of Second Empire France.
-  Though commercially unsuccessful\, these experiments laid the groundwork 
- for the scanning\, machining\, and printing technologies ubiquitous today.
-  Bringing together these rare artifacts\, the exhibition opens up a little
- -known chapter of history to reveal the roots and richness of our contempo
- rary world. An accompanying catalogue features four newly commissioned ess
- ays accompanied by previously unpublished documentation\, deepening our un
- derstanding of this overlooked chapter in the history of art and technolog
- y.\n\nRSVP here.\n\n________\n\nParking\n\nPaid visitor parking is availab
- le along Lomita Drive as well as on the first floor of the Roth Way Garage
-  Structure\, located at the corner of Campus Drive West and Roth Way at 34
- 5 Campus Drive\, Stanford\, CA 94305. From the Palo Alto Caltrain station\
- , the Cantor 
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54551652021803@didiowen
@@ -6710,7 +6651,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-53954321811562@didiowen
-DTSTAMP:20261210T082112Z
+DTSTAMP:20261211T081902Z
 DTSTART:20270126T000000Z
 DTEND:20270126T011500Z
 SUMMARY:[現場] Simon DeDeo | Proofs and reasons in the age of artificial 
@@ -8965,29 +8906,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  ecture prese
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-54322589080002@didiowen
-DTSTAMP:20261209T113617Z
-DTSTART:20261211T010000Z
-DTEND:20261211T010000Z
-SUMMARY:[線上] Lower-Carb Makeovers: Carb Counting and Smart Swaps
-LOCATION:https://healthlibrary.stanford.edu/lectures-events.html#carb-count
- ing
-URL:https://events.stanford.edu/event/lower-carb-makeovers-carb-counting-an
- d-smart-swaps
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54322589080002.ics\nhttps://events.stanford.edu/event/lowe
- r-carb-makeovers-carb-counting-and-smart-swaps\n線上連結: https://heal
- thlibrary.stanford.edu/lectures-events.html#carb-counting\n報名/票券: 
- https://healthlibrary.stanford.edu/lectures-events.html#carb-counting\n\nJ
- essica Shipley\, MS\, RD\, CDCES\, presents a practical session on reducin
- g dietary carbohydrates to support glycemic control. Learn carb counting\,
-  portion control\, label reading\, lower-carb substitutions for common sta
- ples\, sample meal ideas\, and strategies to tailor choices to individual 
- needs and preferences.\n\nJessica Shipley\, MS\, RD\, CDCES\, is a registe
- red dietitian and certified diabetes care and education specialist at Stan
- ford Health Care.
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-54323002574194@didiowen
 DTSTAMP:20261024T005438Z
 DTSTART:20270127T200000Z
@@ -9431,7 +9349,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54511632400099@didiowen
-DTSTAMP:20261210T082028Z
+DTSTAMP:20261211T081834Z
 DTSTART:20270202T200000Z
 DTEND:20270202T213000Z
 SUMMARY:[線上] The Art of Changing Habits
@@ -9461,7 +9379,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54511632767757@didiowen
-DTSTAMP:20261210T082034Z
+DTSTAMP:20261211T081838Z
 DTSTART:20270213T000000Z
 DTEND:20270213T010000Z
 SUMMARY:[線上] The Art and Science of Breathing (February 12 - 26)
@@ -9810,40 +9728,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  \n\nAdditional information coming soon!
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-54561477025888@didiowen
-DTSTAMP:20261209T114145Z
-DTSTART:20261211T030000Z
-DTEND:20261211T050000Z
-SUMMARY:[現場] Three L.A.S.E.R. talks: Astrophysics\, Biology\, AI
-LOCATION:Li Ka Shing Center\, LK 120
-URL:https://events.stanford.edu/event/three-laser-talks-astrophysics-biolog
- y-ai
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54561477025888.ics\nhttps://events.stanford.edu/event/thre
- e-laser-talks-astrophysics-biology-ai\n\nThe LASERs (Leonardo Art Science 
- Evening Rendezvous) are an international program of evening gatherings tha
- t bring artists and scientists together for informal presentations and con
- versation with an audience. This evening\, chaired by cultural historian P
- iero Scaruffi\, will feature these talks:\n\n- Roger Blandford (Stanford/P
- hysics) on "Extreme Physics from Black Holes and Neutron Stars”\n\n- Ste
- phen Quake (Stanford) on "How AI is Changing Our Understanding of Cell Bio
- logy"\n\n- Hermann Nyuykonge Kumbong (Stanford) on “Beyond Autoregressio
- n: Next-Concept Modeling”\n\nThe art component will consist of a lunch-t
- ime Zoom conversation about the poet Fernando Pessoa with Portugal-based s
- cholar Richard Zenith for which you can register at: L.A.S.E.R.: A convers
- ation about poet Fernando Pessoa - Stanford University\n\nRoger Blandford 
- is the Director of the Simons Collaboration on Extreme Electrodynamics of 
- Compact Sources at Stanford. His research interests include compact source
- s\, cosmic rays\, cosmology\, and astrobiology. He is a Fellow of the Roya
- l Society\, the American Academy of Arts and Sciences\, the American Physi
- cal Society and a Member of the National Academy of Sciences. He was award
- ed the 1998 AAS Heineman Prize \, the 2013 RAS Gold Medal\, the 2016 Crafo
- ord Prize for Astronomy and the 2020 Shaw Prize for Astronomy.\n\nHermann 
- Nyuykonge Kumbong\, originally from Cameroon\, is pursuing a PhD in comput
- er science at Stanford School of Engineering. His research has been publis
- hed at top AI co
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-54563665090992@didiowen
 DTSTAMP:20261210T113839Z
 DTSTART:20261212T023000Z
@@ -10064,7 +9948,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54596302275169@didiowen
-DTSTAMP:20261210T075621Z
+DTSTAMP:20261210T202427Z
 DTSTART:20270113T020000Z
 DTEND:20270113T043000Z
 SUMMARY:[現場] Music Workshop: The Bond of Poetry and Mysticism with Pers
@@ -10103,7 +9987,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54596302276194@didiowen
-DTSTAMP:20261210T075621Z
+DTSTAMP:20261210T202427Z
 DTSTART:20270127T020000Z
 DTEND:20270127T043000Z
 SUMMARY:[現場] Music Workshop: The Bond of Poetry and Mysticism with Pers
@@ -10142,7 +10026,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54596302278243@didiowen
-DTSTAMP:20261210T075621Z
+DTSTAMP:20261210T202427Z
 DTSTART:20270210T020000Z
 DTEND:20270210T043000Z
 SUMMARY:[現場] Music Workshop: The Bond of Poetry and Mysticism with Pers
@@ -10181,7 +10065,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54596302279268@didiowen
-DTSTAMP:20261210T075621Z
+DTSTAMP:20261210T202427Z
 DTSTART:20270224T020000Z
 DTEND:20270224T043000Z
 SUMMARY:[現場] Music Workshop: The Bond of Poetry and Mysticism with Pers
@@ -10220,7 +10104,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54596302281317@didiowen
-DTSTAMP:20261210T075621Z
+DTSTAMP:20261210T202427Z
 DTSTART:20270310T020000Z
 DTEND:20270310T043000Z
 SUMMARY:[現場] Music Workshop: The Bond of Poetry and Mysticism with Pers
@@ -10326,21 +10210,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  Discuss the causes of heavy menstrual bleeding\n3. Identify treatment opti
  ons for heavy menstrual bleeding in teens and young adults\n\nAccreditatio
  nIn support of improving patient care\, Stanfor
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-54605101106934@didiowen
-DTSTAMP:20261210T114003Z
-DTSTART:20261210T230000Z
-DTEND:20261210T230000Z
-SUMMARY:[現場] Green Library Book Display: Family Sagas
-LOCATION:Hohbach Hall
-URL:https://events.stanford.edu/event/green-library-book-display-family-sag
- as
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54605101106934.ics\nhttps://events.stanford.edu/event/gree
- n-library-book-display-family-sagas\n\nGreen Library's latest book display
-  features books and stories about family sagas. All books are available to
-  check out.
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101108983@didiowen
@@ -10792,40 +10661,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
   talk is part of  The Program in Histor
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-54658531822968@didiowen
-DTSTAMP:20261209T212331Z
-DTSTART:20261210T200000Z
-DTEND:20261210T200000Z
-SUMMARY:[現場] The Laws of the Buddha and the Laws of the Land: Buddhism\
- , Law\, and the Practices of Legal Pluralism in Sri Lanka
-LOCATION:Encina Commons\, 123
-URL:https://events.stanford.edu/event/the-laws-of-the-buddha-and-the-laws-o
- f-the-land-buddhism-law-and-the-practices-of-legal-pluralism-in-sri-lanka
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54658531822968.ics\nhttps://events.stanford.edu/event/the-
- laws-of-the-buddha-and-the-laws-of-the-land-buddhism-law-and-the-practices
- -of-legal-pluralism-in-sri-lanka\n報名/票券: https://forms.gle/tUHJS7n
- Qgak4W1W57\n\nAbout the event \nAlthough rarely acknowledged\, Buddhist mo
- nastics are among the most active jurists and lawmakers in Asia\, operatin
- g sophisticated networks of courts and constitutions while also navigating
- —and shaping—secular legal systems. How do Buddhist monastics deal wit
- h this situation of legal pluralism? And what can the lives of Buddhist mo
- nks tell us about managing multi-legality in other contexts? Drawing on hi
- s new book\, Courts\, Constitutions and Karma\, Schonthal explores these q
- uestions in the context of Sri Lanka and offers broader reflections on the
-  intersections of religion and law across Asia.\n \n\nAbout the Speaker\nB
- enjamin Schonthal is Professor in the Religion Programme and Affiliate Pro
- fessor in Law at the University of Otago in Aotearoa New Zealand\, where h
- e also co-directs the Otago Centre for Law & Society. Schonthal received h
- is Ph.D. from the University of Chicago and has held visiting positions at
-  Northwestern University\, the Institute for Advanced Studies (Bielefeld) 
- and the Law School at the University of Chicago. His research examines how
-  religion\, law and politics intersect in South and Southeast Asia. His la
- test book is Courts\, Constitutions and Karma: Buddhism\, Law and Practice
- s of Legal Pluralism in Sri Lanka (Cambridge University Press\, Studies in
-  Law & Society\, 2026).
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-54667433170838@didiowen
 DTSTAMP:20261201T232440Z
 DTSTART:20270115T200000Z
@@ -11104,17 +10939,17 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
   at least
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-54692947715086@didiowen
-DTSTAMP:20261204T202432Z
-DTSTART:20270128T003000Z
-DTEND:20270128T020000Z
+UID:stanford-54746036833273@didiowen
+DTSTAMP:20261210T202433Z
+DTSTART:20270204T003000Z
+DTEND:20270204T020000Z
 SUMMARY:[現場] Book Talk: Erica Camisa Morale: The Mystery of Death and t
  he Spark of the Self. East Slavic Lyrics\, 1669-1812
 LOCATION:Building 260\, Pigott Hall\, Rm. 216
 URL:https://events.stanford.edu/event/book-talk-erica-camisa-morale-the-mys
  tery-of-death-and-the-spark-of-the-self-east-slavic-lyrics-1669-1812
 DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54692947715086.ics\nhttps://events.stanford.edu/event/book
+ public-events/e/54746036833273.ics\nhttps://events.stanford.edu/event/book
  -talk-erica-camisa-morale-the-mystery-of-death-and-the-spark-of-the-self-e
  ast-slavic-lyrics-1669-1812\n\nRSVP for the book talk with Erica Camis Mor
  ale\n\nThe Mystery of Death and the Spark of the Self. East Slavic Lyrics\
@@ -11196,23 +11031,23 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54719082846356@didiowen
-DTSTAMP:20261209T223638Z
+DTSTAMP:20261210T185911Z
 DTSTART:20270122T000000Z
 DTEND:20270122T020000Z
 SUMMARY:[現場] K-Pop’s New Era: Meet-and-Greet with B.Wave Pre-Debut Tr
  ainees and BEGRITZ Virtual Concert
 LOCATION:Knight Building\, 102
-URL:https://events.stanford.edu/event/k-pops-new-era-meet-and-greet-with-bo
- ve-and-begritz-virtual-concert
+URL:https://events.stanford.edu/event/k-pops-new-era-meet-and-greet-with-bw
+ ave-and-begritz-virtual-concert
 DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  public-events/e/54719082846356.ics\nhttps://events.stanford.edu/event/k-po
- ps-new-era-meet-and-greet-with-bove-and-begritz-virtual-concert\n報名/
+ ps-new-era-meet-and-greet-with-bwave-and-begritz-virtual-concert\n報名/
  票券: https://luma.com/9m71fly2\n\nJoin us for a meet-and-greet with K-p
  op idol group pre-debut trainees from B.Wave Entertainment (produced by fo
  rmer Blackpink producer-songwriter R.Tee)\, who are performing the halftim
  e show at the Syracuse vs. Stanford women’s basketball game later in the
   evening. A limited number of game tickets will be available free for atte
- ndees. \n\nAfter the B.wave team departs for their pre-game soundcheck\, K
+ ndees. \n\nAfter the B.Wave team departs for their pre-game soundcheck\, K
  orean food will be served\, and at 5:15pm virtual boy group BEGRITZ is sch
  eduled to stream a mini-concert straight out of Seoul. In tandem with our 
  viewing party\, global fandom can join online for this cutting-edge perfor
@@ -11223,12 +11058,12 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  ss her vision for the Korea Program’s future projects as well as opportu
  nities for alumni and students. Head of Lab Steven Nam will introduce the 
  Stanford Entertech & AI Lab\, a part of CodeX - The Stanford Center for Le
- gal Informatics.   \n\nPlease RSVP here.\n\n \n\nAbout the artists:\n\nAbo
- ut the artists:\n\nB.Wave Pre-Debut Trainees\n\nComposed of members from K
- orea\, Japan\, and Thailand—Yui\, Eunseo\, Taeyun\, Kyra\, Mio\, Gimin\,
-  Jooeun\, and Heeyeon—B.Wave Entertainment's K-pop idol group pre-debut 
- trainees are part of a new wave of music artists experimenting with emergi
- ng technologies. Follow
+ gal Informatics.   \n\nPlease RSVP here.\n\n \n\nAbout the artists:\n\nB.W
+ ave Pre-Debut Trainees\n\nComposed of members from Korea\, Japan\, and Tha
+ iland—Yui\, Eunseo\, Taeyun\, Kyra\, Mio\, Gimin\, Jooeun\, and Heeyeon
+ —B.Wave Entertainment's K-pop idol group pre-debut trainees are part of 
+ a new wave of music artists experimenting with emerging technologies. Foll
+ owing their halftime s
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54719798214433@didiowen
@@ -11686,7 +11521,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54728140653575@didiowen
-DTSTAMP:20261208T195500Z
+DTSTAMP:20261210T165933Z
 DTSTART:20270125T203000Z
 DTEND:20270125T213000Z
 SUMMARY:[混合] eWEAR Seminar: Physical AI for Wearables
@@ -11713,15 +11548,20 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
   description of the user’s body state to better anticipate changes in th
  eir gait or activity.\n\n \n\n“Reimagining the Human-Machine Interface: 
  AI-Integrated Smart Glasses Powered by Advanced Sensors”\n\nSpeaker: Oma
- r Abed\, CTO\, TDK InvenSense\n\nAbstract: Coming Soon.
+ r Abed\, CTO\, TDK InvenSense\n\nAbstract: Smart glasses are poised to bec
+ ome the next ubiquitous personal device\, driven by advances in sensing\, 
+ low-power processing\, and intelligent system integration. In this keynote
+ \, we will explore the sensor technologies and architectural choices that 
+ will shape the future of smart-glasses platforms and determine which solut
+ ions will succeed in the market.\n\nAttendees will get a technical deep di
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54729566305425@didiowen
-DTSTAMP:20261209T001720Z
+DTSTAMP:20261210T194226Z
 DTSTART:20270406T230000Z
 DTEND:20270407T010000Z
-SUMMARY:[現場] Save the Date: CAS Centering Africa Annual Lecture Featuri
- ng Hakeem Belo-Osagie.
+SUMMARY:[現場]  Africa on its Own Terms: Power\, Capital\, and the New Wo
+ rld Order - Hakeem Belo-Osagie.
 LOCATION:Encina Commons\, Room 123
 URL:https://events.stanford.edu/event/save-the-date-cas-centering-africa-an
  nual-lecture-featuring-hakeem-belo-osagie
@@ -11729,27 +11569,27 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  public-events/e/54729566305425.ics\nhttps://events.stanford.edu/event/save
  -the-date-cas-centering-africa-annual-lecture-featuring-hakeem-belo-osagie
  \n報名/票券: https://forms.gle/QBoXW7mXQvjPfWZ4A\n\nStanford Universit
- y’s Center for African Studies presents the Centering Africa Annual Lect
- ure\, featuring Nigerian entrepreneur and investor Hakeem Belo-Osagie.\n\n
- Hakeem Belo-Osagie is a renowned Nigerian entrepreneur\, investor\, and ed
- ucator whose career over the past four decades has helped shape modern Afr
- ican enterprise\, financial markets\, and global scholarship on the contin
- ent. He currently serves as a Senior Lecturer of Business Administration a
- t Harvard Business School\, where his teaching and research examine doing 
- business in Africa and the strategic realities of emerging markets. He als
- o chairs the Board of Trustees for Harvard’s Center for African Studies 
- and previously taught as a Lecturer in Management at the Stanford Graduate
-  School of Business.\n\nAcross the private sector\, Mr. Belo-Osagie is the
-  Founder and Chairman of Metis Capital Partners\, an investment and adviso
- ry firm focused on large-scale African transactions\, and Chairman of FSDH
-  Holding Company Limited\, a premier Nigerian financial services group he 
- originally founded as First Securities Discount House. He also serves as C
- hairman of the Board for Duval Properties Limited and Chocolate City Group
- \, a leading African entertainment and music company\, and acts as an Expe
- rt Global Advisor to the Norwegian energy company Equinor. Earlier in his 
- career\, following public service as Special Assistant on Oil and Gas in t
- he Office of the President of Nigeria\, he led the historic turnaround of 
- the United Bank for Afri
+ y’s Center for African Studies presents its Centering Africa Annual Lect
+ ure\, featuring Nigerian entrepreneur and investor Hakeem Belo-Osagie. The
+  Centering Africa Annual Lecture highlights the work and ideas of leading 
+ figures from Africa and its diaspora and invites discussion of their contr
+ ibutions. \n\nAbout the speaker:\n\nHakeem Belo-Osagie is a prominent figu
+ re in the Nigerian business landscape\, boasting a diverse career spanning
+  sectors\, including financial services\, energy\, telecoms\, and real est
+ ate. He is the chair and main stakeholder of Metis Capital Partners\, focu
+ sed on delivering large-ticket transactions in Africa to international inv
+ estment partners. Duval Properties Ltd\, engaged in real estate developmen
+ t\, and FSDH Holding Company\, a financial services holding company. He\nc
+ urrently lectures at both Stanford Business School and Harvard Business Sc
+ hool\, where he co-designed the first course on Africa within the MBA prog
+ ram. He has been a visiting lecturer at Stanford Business School and Cambr
+ idge University.\n\nInternationally\, Mr. Belo-Osagie advises prestigious 
+ institutions including Brookings Institute\, Harvard University’s Global
+  Advisory Board\, and the International Institute for Strategic Studies. H
+ e chairs the Advisory Board of SEED at Stanford University. He is also a m
+ ember of Yale University President’s Council on International Activities
+  and serves as Chair of the Nigerian National Committee for the United Wor
+ ld Colleges (UWC).\n\nMr. Belo-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54729749484720@didiowen
@@ -12018,8 +11858,42 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  ach session.
 END:VEVENT
 BEGIN:VEVENT
+UID:stanford-54747363573930@didiowen
+DTSTAMP:20261210T235418Z
+DTSTART:20270408T000000Z
+DTEND:20270408T000000Z
+SUMMARY:[現場] Translating Indenture: The Poetry of Song and Resistance
+LOCATION:Encina Commons\, 123
+URL:https://events.stanford.edu/event/translating-indenture-the-poetry-of-s
+ ong-and-resistance
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54747363573930.ics\nhttps://events.stanford.edu/event/tran
+ slating-indenture-the-poetry-of-song-and-resistance\n報名/票券: https:
+ //docs.google.com/forms/d/1K-aWe-qaqztE7PgDKl2vh_tiYQw10riwNTp625T67HE/pre
+ view\n\nThis event is sponsored by the Center for South Asia.\n\nThis talk
+  will speak about the act of translation as a continuation of folk practic
+ e given the state of migration and cultural erasure that Indo-Guyanese hav
+ e historically survived from the 1800s to the present. Looking into song a
+ nd language use (the politics and considerations of language choice) as a 
+ praxis\, this will also contain a reading of story and song in translation
+ . \n\nThe Stanford Bookstore will be present to sell Mohabir's latest book
+ \,  Banbas / Exile: A Ramayan Retelling  (Milkweed Editions 2026)\, until 
+ 6:30 PM. \n\nRajiv Mohabir is the author of six books of poetry\, the late
+ st is Banbas / Exile: A Ramayan Retelling  (Milkweed Editions 2026). His b
+ ooks have been awarded gold in Forward Indies and Eric Hoffer Medal Provoc
+ ateur. His other honors include being finalist for the National Book Criti
+ cs Circle Award\, the PEN/America Open Book Award\, the Lambda Literary Aw
+ ard\, the Publishing Triangle Award for Poetry and Gay Nonfiction\, the Co
+ lorado Book Award and both second place and finalist for the Guyana Prize 
+ for Literature. His translations have won the Harold Morton Landon Transla
+ tion Award from the American Academy of Poets. He has also received fundin
+ g from the Massachusetts Arts Council. Currently\, an associate professor 
+ of poetry\, he directs the MFA and undergrad creative writing program at t
+ he University of Colorado\, Boulder.
+END:VEVENT
+BEGIN:VEVENT
 UID:stanford-54737948831703@didiowen
-DTSTAMP:20261209T223114Z
+DTSTAMP:20261210T235418Z
 DTSTART:20270408T003000Z
 DTEND:20270408T003000Z
 SUMMARY:[現場] Translating Indenture: The Poetry of Song and Resistance
@@ -12047,9 +11921,37 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  lorado Book Award and both second place and finalist for the Guyana Prize 
  for Literature. His translations have won the Harold Morton Landon Transla
  tion Award from the American Academy of Poets. He has also received fundin
- g from the Massachusetts Arts Council. Currently\, an associate professor\
- , he is an associate professor of poetry directs the MFA and undergrad cre
- ative writing program at the University of Colorado\, Boulder.
+ g from the Massachusetts Arts Council. Currently\, an associate professor 
+ of poetry\, he directs the MFA and undergrad creative writing program at t
+ he University of Colorado\, Boulder.
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-54745453948613@didiowen
+DTSTAMP:20261210T185430Z
+DTSTART:20270114T003000Z
+DTEND:20270114T020000Z
+SUMMARY:[現場] Digital Humanities in Slavic Studies: Dennis Yi Tenen: Vla
+ dimir Propp's Morphology in the Archives
+LOCATION:Building 260\, Pigott Hall\, Rm. 216
+URL:https://events.stanford.edu/event/digital-humanities-in-slavic-studies-
+ dennis-yi-tenen-vladimir-propps-morphology-in-the-archives
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54745453948613.ics\nhttps://events.stanford.edu/event/digi
+ tal-humanities-in-slavic-studies-dennis-yi-tenen-vladimir-propps-morpholog
+ y-in-the-archives\n\n"Vladimir Propp's Morphology in the Archives"\n\nIn t
+ his talk we will accomplish two things:  first consider the intellectual h
+ istory of Propp's Morphology in the broader context of American and French
+  "professional" formalisms. Second\, given the generative nature of Propps
+ 's method\, we will consider it as a diagnostic tool for discovering plot 
+ reuse in fast fiction computationally.\n\nDennis Yi Tenen is a Professor o
+ f English and Comparative Literature at Columbia University and a software
+  engineer. He directs the Narrative Intelligence Lab\, where he studies co
+ llective storytelling by collective means. His new book\, Author Function:
+  Literary Labor in the History of Machine Intelligence\, is forthcoming wi
+ th the University of Chicago Press in 2027. His recent work includes Liter
+ ary Theory for Robots (Norton\, 2024)\, “The Standardization of Fast Fic
+ tion” (Computational Humanities Research)\, and “Anatomy of Vaccine He
+ sitancy” (Narrative).
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54738444718454@didiowen
@@ -12067,5 +11969,243 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  odernisms reading group and Professor Ilchuk in collaboration with her Win
  ter 2027 course\, Memory Matters\n\nSponsored by the Department of Slavic 
  Languages and Literatures.
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-54744806383364@didiowen
+DTSTAMP:20261210T192517Z
+DTSTART:20270114T200000Z
+DTEND:20270114T213000Z
+SUMMARY:[現場] DAAAS Faculty Research Seminar(s) 2027
+LOCATION:Building 80\, 114
+URL:https://events.stanford.edu/event/daaas-faculty-research-seminars-2027
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54744806383364.ics\nhttps://events.stanford.edu/event/daaa
+ s-faculty-research-seminars-2027\n報名/票券: https://docs.google.com/d
+ ocument/d/19jcbhqpXWC_pqGuhkpTDP-_rH2-ItJ2yDRjWhawup94/edit?tab=t.0\n\nPle
+ ase join the Department of African and African American Studies (DAAAS) fo
+ r a series of faculty research seminars in the winter and spring quarter 2
+ 027:\n\nJanuary 14:  Atlantic Dreams: How a 16th Century African Empire Pl
+ anned to Colonize the Americas-Dr. Samia Errazzouki.\n\nAfter having invad
+ ed the Songhai Empire in 1591\, the Sa’dian Dynasty now set its sights o
+ n establishing a settlement across the Atlantic. For years\, Sultan Ahmad 
+ al-Mansur developed concrete plans to join the ranks of his Spanish and Po
+ rtuguese neighbors in expanding his empire westward. These plans included 
+ sending an envoy to the Americas in the 1580s\, selling sugar to Queen Eli
+ zabeth I in exchange for premium English shipbuilding lumber\, and earmark
+ ing the equivalent of over $25 million in gold to fund the venture. Ultima
+ tely\, Sultan Ahmad al-Mansur did not live long enough to see his plans in
+ to fruition as his sons tore apart the kingdom in a bloody succession cris
+ is that eventually brought the end of the Sa’dian Dynasty. This talk wil
+ l take a close look at the Sa’dian Dynasty’s Atlantic ambitions and as
+ k whether or not those Atlantic dreams may have been what brought the dyna
+ sty down in the early 17th century.\n\nMarch 11: Right vs. Rights: How AI 
+ Challenges Copyright and IP in Music - Professor Matthew Morrison.\n\nWhil
+ e the developments in AI and popular music continue to grow in use exponen
+ tially\, the regulations on the application of these technologies commerci
+ ally and otherwise are lagging in the U
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-54744806386437@didiowen
+DTSTAMP:20261210T192517Z
+DTSTART:20270311T200000Z
+DTEND:20270311T213000Z
+SUMMARY:[現場] DAAAS Faculty Research Seminar(s) 2027
+LOCATION:Building 80\, 114
+URL:https://events.stanford.edu/event/daaas-faculty-research-seminars-2027
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54744806386437.ics\nhttps://events.stanford.edu/event/daaa
+ s-faculty-research-seminars-2027\n報名/票券: https://docs.google.com/d
+ ocument/d/19jcbhqpXWC_pqGuhkpTDP-_rH2-ItJ2yDRjWhawup94/edit?tab=t.0\n\nPle
+ ase join the Department of African and African American Studies (DAAAS) fo
+ r a series of faculty research seminars in the winter and spring quarter 2
+ 027:\n\nJanuary 14:  Atlantic Dreams: How a 16th Century African Empire Pl
+ anned to Colonize the Americas-Dr. Samia Errazzouki.\n\nAfter having invad
+ ed the Songhai Empire in 1591\, the Sa’dian Dynasty now set its sights o
+ n establishing a settlement across the Atlantic. For years\, Sultan Ahmad 
+ al-Mansur developed concrete plans to join the ranks of his Spanish and Po
+ rtuguese neighbors in expanding his empire westward. These plans included 
+ sending an envoy to the Americas in the 1580s\, selling sugar to Queen Eli
+ zabeth I in exchange for premium English shipbuilding lumber\, and earmark
+ ing the equivalent of over $25 million in gold to fund the venture. Ultima
+ tely\, Sultan Ahmad al-Mansur did not live long enough to see his plans in
+ to fruition as his sons tore apart the kingdom in a bloody succession cris
+ is that eventually brought the end of the Sa’dian Dynasty. This talk wil
+ l take a close look at the Sa’dian Dynasty’s Atlantic ambitions and as
+ k whether or not those Atlantic dreams may have been what brought the dyna
+ sty down in the early 17th century.\n\nMarch 11: Right vs. Rights: How AI 
+ Challenges Copyright and IP in Music - Professor Matthew Morrison.\n\nWhil
+ e the developments in AI and popular music continue to grow in use exponen
+ tially\, the regulations on the application of these technologies commerci
+ ally and otherwise are lagging in the U
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-54744806389510@didiowen
+DTSTAMP:20261210T192517Z
+DTSTART:20270513T190000Z
+DTEND:20270513T203000Z
+SUMMARY:[現場] DAAAS Faculty Research Seminar(s) 2027
+LOCATION:Building 80\, 114
+URL:https://events.stanford.edu/event/daaas-faculty-research-seminars-2027
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54744806389510.ics\nhttps://events.stanford.edu/event/daaa
+ s-faculty-research-seminars-2027\n報名/票券: https://docs.google.com/d
+ ocument/d/19jcbhqpXWC_pqGuhkpTDP-_rH2-ItJ2yDRjWhawup94/edit?tab=t.0\n\nPle
+ ase join the Department of African and African American Studies (DAAAS) fo
+ r a series of faculty research seminars in the winter and spring quarter 2
+ 027:\n\nJanuary 14:  Atlantic Dreams: How a 16th Century African Empire Pl
+ anned to Colonize the Americas-Dr. Samia Errazzouki.\n\nAfter having invad
+ ed the Songhai Empire in 1591\, the Sa’dian Dynasty now set its sights o
+ n establishing a settlement across the Atlantic. For years\, Sultan Ahmad 
+ al-Mansur developed concrete plans to join the ranks of his Spanish and Po
+ rtuguese neighbors in expanding his empire westward. These plans included 
+ sending an envoy to the Americas in the 1580s\, selling sugar to Queen Eli
+ zabeth I in exchange for premium English shipbuilding lumber\, and earmark
+ ing the equivalent of over $25 million in gold to fund the venture. Ultima
+ tely\, Sultan Ahmad al-Mansur did not live long enough to see his plans in
+ to fruition as his sons tore apart the kingdom in a bloody succession cris
+ is that eventually brought the end of the Sa’dian Dynasty. This talk wil
+ l take a close look at the Sa’dian Dynasty’s Atlantic ambitions and as
+ k whether or not those Atlantic dreams may have been what brought the dyna
+ sty down in the early 17th century.\n\nMarch 11: Right vs. Rights: How AI 
+ Challenges Copyright and IP in Music - Professor Matthew Morrison.\n\nWhil
+ e the developments in AI and popular music continue to grow in use exponen
+ tially\, the regulations on the application of these technologies commerci
+ ally and otherwise are lagging in the U
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-54744806392583@didiowen
+DTSTAMP:20261210T192517Z
+DTSTART:20270527T190000Z
+DTEND:20270527T203000Z
+SUMMARY:[現場] DAAAS Faculty Research Seminar(s) 2027
+LOCATION:Building 80\, 114
+URL:https://events.stanford.edu/event/daaas-faculty-research-seminars-2027
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54744806392583.ics\nhttps://events.stanford.edu/event/daaa
+ s-faculty-research-seminars-2027\n報名/票券: https://docs.google.com/d
+ ocument/d/19jcbhqpXWC_pqGuhkpTDP-_rH2-ItJ2yDRjWhawup94/edit?tab=t.0\n\nPle
+ ase join the Department of African and African American Studies (DAAAS) fo
+ r a series of faculty research seminars in the winter and spring quarter 2
+ 027:\n\nJanuary 14:  Atlantic Dreams: How a 16th Century African Empire Pl
+ anned to Colonize the Americas-Dr. Samia Errazzouki.\n\nAfter having invad
+ ed the Songhai Empire in 1591\, the Sa’dian Dynasty now set its sights o
+ n establishing a settlement across the Atlantic. For years\, Sultan Ahmad 
+ al-Mansur developed concrete plans to join the ranks of his Spanish and Po
+ rtuguese neighbors in expanding his empire westward. These plans included 
+ sending an envoy to the Americas in the 1580s\, selling sugar to Queen Eli
+ zabeth I in exchange for premium English shipbuilding lumber\, and earmark
+ ing the equivalent of over $25 million in gold to fund the venture. Ultima
+ tely\, Sultan Ahmad al-Mansur did not live long enough to see his plans in
+ to fruition as his sons tore apart the kingdom in a bloody succession cris
+ is that eventually brought the end of the Sa’dian Dynasty. This talk wil
+ l take a close look at the Sa’dian Dynasty’s Atlantic ambitions and as
+ k whether or not those Atlantic dreams may have been what brought the dyna
+ sty down in the early 17th century.\n\nMarch 11: Right vs. Rights: How AI 
+ Challenges Copyright and IP in Music - Professor Matthew Morrison.\n\nWhil
+ e the developments in AI and popular music continue to grow in use exponen
+ tially\, the regulations on the application of these technologies commerci
+ ally and otherwise are lagging in the U
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-54745924823918@didiowen
+DTSTAMP:20261210T235418Z
+DTSTART:20270209T013000Z
+DTEND:20270209T033000Z
+SUMMARY:[混合] Anesthesiology Grand Rounds with 20th US Surgeon General: 
+ Advancing Health in Turbulent Times
+LOCATION:New Stanford Hospital\, Assembly Hall (3rd floor rooftop)
+URL:https://events.stanford.edu/event/anesthesiology-grand-rounds-with-20th
+ -us-surgeon-general-advancing-health-in-turbulent-times
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54745924823918.ics\nhttps://events.stanford.edu/event/anes
+ thesiology-grand-rounds-with-20th-us-surgeon-general-advancing-health-in-t
+ urbulent-times\n線上資訊:\nLink: https://stanford.zoom.us/j/984668979
+ 72?pwd=CXtWARXswbvykn49uurrRKuDlKE4UZ.1\nMeeting ID: 984 6689 7972\nPassco
+ de: 825952\n\nFaculty\, residents\, fellows\, students\, and staff from ac
+ ross the University are invited to join the Department of Anesthesiology\,
+  Perioperative and Pain Medicine Grand Rounds at Stanford Hospital on Adva
+ ncing Health in Turbulent Times with Dr. Jerome Adams. The session learnin
+ g objectives are:\n\n Explore impact of social\, economic\, and healthcare
+  system challenges on patient outcomes and provider well-being during peri
+ ods of uncertainty and change. Identify strategies to improve resilience\,
+  adaptability\, and equitable healthcare delivery in rapidly evolving clin
+ ical environments.Discuss innovative approaches and collaborative solution
+ s that promote sustainable health advancement for patients\, providers\, a
+ nd communities during turbulent timesDr. Adams is a former Indiana State H
+ ealth Commissioner and the 20th US Surgeon General\, and currently serves 
+ as Executive Director of Health Empowerment Initiatives and the Center for
+  Community Health Enhancement and Learning (HEAL) at Purdue University. In
+  these roles he has promoted public policies to promote mental health and 
+ wellness\, and address substance misuse. \n\nAs the 20th U.S. Surgeon Gene
+ ral and a prior member of the President’s Coronavirus task force\, Dr. A
+ dams has been at the forefront of America’s most pressing health challen
+ ges. A regular communicator via tv\, radio\, and print\, Dr. Adams is an e
+ xpert not just in the science\, but also in communicating the science to t
+ he lay public and making it relevant to various audiences.
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-54746383580416@didiowen
+DTSTAMP:20261210T212424Z
+DTSTART:20270115T200000Z
+DTEND:20270115T210000Z
+SUMMARY:[現場] Aske Damtoft Poulsen (Lund University) "The Anatomy of Cou
+ nterfactual Thinking in Roman Historiography"
+LOCATION:Building 110\, 112
+URL:https://events.stanford.edu/event/aske-damtoft-poulsen-lund-university-
+ the-anatomy-of-counterfactual-thinking-in-roman-historiography
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54746383580416.ics\nhttps://events.stanford.edu/event/aske
+ -damtoft-poulsen-lund-university-the-anatomy-of-counterfactual-thinking-in
+ -roman-historiography\n\nTalk description:\n\nCounterfactual thinking (CT)
+  is a pervasive human practice that fundamentally shapes our experience of
+  reality (Butter et al. 2011). From the trivial (what if I had remembered 
+ to start the dishwasher this morning…?) to the potentially life-changing
+  (what if I had not crossed that red light…?)\, imagining alternatives t
+ o what really happened responds to a basic human need to understand our pl
+ ace in the world. By sharpening the awareness of an actual outcome through
+  mental juxtaposition with a possible one\, CT helps us make sense of the 
+ past and come to terms with the present (the contrast effect)\; and by off
+ ering insights into the causes of past outcomes\, it helps us learn from t
+ he past and influences future decision-making (the causal inference effect
+ ). While an upward counterfactual (when the alternative is better than the
+  actual outcome) often imbues readers with discomfort and regret but has g
+ reater learning potential\, a downward counterfactual (when the alternativ
+ e is worse) often causes a sense of relief but has less learning potential
+  (Roese & Morrison 2009\; Roese & Epstude 2017).\n\nLiterature mirrors thi
+ s pervasive human practice both in its capability to explicitly imagine al
+ ternative realities\, e.g. Robert Harris’ Fatherland\, and in its more s
+ ubtle evocation of paths not taken\, e.g. Kazuo Ishiguro’s Remains of th
+ e Day (Dannenberg 2008). In daily life as well as in literature\, CT is a 
+ gateway to attitudes and beliefs (Wenzlhuemer 2009): Do we tend to 
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-54747512638923@didiowen
+DTSTAMP:20261211T002424Z
+DTSTART:20270224T200000Z
+DTEND:20270225T004500Z
+SUMMARY:[現場] 2027 Clinical Trial Bootcamp
+LOCATION:Simonyi Conference Center\, CoDa\, W450
+URL:https://events.stanford.edu/event/2027-clinical-trial-bootcamp
+DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
+ public-events/e/54747512638923.ics\nhttps://events.stanford.edu/event/2027
+ -clinical-trial-bootcamp\n報名/票券: https://docs.google.com/forms/d/e
+ /1FAIpQLScOTJ5se9AvAh_bTvcGHLIJI5AOTrkzBSM1PmVjSVxkj4OY8g/viewform?usp=hea
+ der\n\nAnatomy of a Clinical Trial: A Behind-the Scenes Look at Next-Gen C
+ ell Therapy\n\nStanford Alpha Clinic's Education Working Group is pleased 
+ to present the Third Annual Clinical Trial Bootcamp.\n\nBy the end of the 
+ bootcamp\, participants will be able to:\n\nDescribe the pathway from labo
+ ratory discovery to first patient in a cell therapy trial\, using the firs
+ t Allo-CAR-Transplant trial at Stanford as a case study.Explain the regula
+ tory and manufacturing requirements that support an Investigational New Dr
+ ug (IND) application.Identify the essential components of a clinical trial
+  protocol and the team responsible for developing it.Outline strategies fo
+ r budget development\, identifying funding sources and strengthening grant
+  applications.Summarize the approvals and resources required to activate a
+  clinical trial at an academic medical center.This bootcamp is designed fo
+ r gene and cell therapy researchers\, fellows\, postdocs\, nurses and nurs
+ e practitioners\, and clinical research staff. Anyone with a keen interest
+  in translational science is welcome.\n\nCheck out our previous events her
+ e as some information may be referenced. \n\nPlease reach out to alphaclin
+ ic@stanford.edu with any questions.
 END:VEVENT
 END:VCALENDAR

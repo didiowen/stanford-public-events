@@ -4,7 +4,7 @@ PRODID:-//didiowen//stanford-public-events//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mine-54728140653575@didiowen
-DTSTAMP:20261208T195500Z
+DTSTAMP:20261210T165933Z
 DTSTART:20270125T203000Z
 DTEND:20270125T213000Z
 SUMMARY:[混合] eWEAR Seminar: Physical AI for Wearables
@@ -30,6 +30,11 @@ DESCRIPTION:https://events.stanford.edu/event/ewear-seminar-physical-ai-for
  s body state to better anticipate changes in their gait or activity.\n\n \
  n\n“Reimagining the Human-Machine Interface: AI-Integrated Smart Glasses
   Powered by Advanced Sensors”\n\nSpeaker: Omar Abed\, CTO\, TDK InvenSen
- se\n\nAbstract: Coming Soon.
+ se\n\nAbstract: Smart glasses are poised to become the next ubiquitous per
+ sonal device\, driven by advances in sensing\, low-power processing\, and 
+ intelligent system integration. In this keynote\, we will explore the sens
+ or technologies and architectural choices that will shape the future of sm
+ art-glasses platforms and determine which solutions will succeed in the ma
+ rket.\n\nAttendees will get a technical deep di
 END:VEVENT
 END:VCALENDAR

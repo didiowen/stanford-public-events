@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54746383580416@didiowen
+DTSTAMP:20261210T212424Z
+DTSTART:20270115T200000Z
+DTEND:20270115T210000Z
+SUMMARY:[現場] Aske Damtoft Poulsen (Lund University) "The Anatomy of Cou
+ nterfactual Thinking in Roman Historiography"
+LOCATION:Building 110\, 112
+URL:https://events.stanford.edu/event/aske-damtoft-poulsen-lund-university-
+ the-anatomy-of-counterfactual-thinking-in-roman-historiography
+DESCRIPTION:https://events.stanford.edu/event/aske-damtoft-poulsen-lund-uni
+ versity-the-anatomy-of-counterfactual-thinking-in-roman-historiography\n\n
+ Talk description:\n\nCounterfactual thinking (CT) is a pervasive human pra
+ ctice that fundamentally shapes our experience of reality (Butter et al. 2
+ 011). From the trivial (what if I had remembered to start the dishwasher t
+ his morning…?) to the potentially life-changing (what if I had not cross
+ ed that red light…?)\, imagining alternatives to what really happened re
+ sponds to a basic human need to understand our place in the world. By shar
+ pening the awareness of an actual outcome through mental juxtaposition wit
+ h a possible one\, CT helps us make sense of the past and come to terms wi
+ th the present (the contrast effect)\; and by offering insights into the c
+ auses of past outcomes\, it helps us learn from the past and influences fu
+ ture decision-making (the causal inference effect). While an upward counte
+ rfactual (when the alternative is better than the actual outcome) often im
+ bues readers with discomfort and regret but has greater learning potential
+ \, a downward counterfactual (when the alternative is worse) often causes 
+ a sense of relief but has less learning potential (Roese & Morrison 2009\;
+  Roese & Epstude 2017).\n\nLiterature mirrors this pervasive human practic
+ e both in its capability to explicitly imagine alternative realities\, e.g
+ . Robert Harris’ Fatherland\, and in its more subtle evocation of paths 
+ not taken\, e.g. Kazuo Ishiguro’s Remains of the Day (Dannenberg 2008). 
+ In daily life as well as in literature\, CT is a gateway to attitudes and 
+ beliefs (Wenzlhuemer 2009): Do we tend to 
+END:VEVENT
+END:VCALENDAR

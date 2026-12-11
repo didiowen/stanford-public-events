@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54745453948613@didiowen
+DTSTAMP:20261210T185430Z
+DTSTART:20270114T003000Z
+DTEND:20270114T020000Z
+SUMMARY:[現場] Digital Humanities in Slavic Studies: Dennis Yi Tenen: Vla
+ dimir Propp's Morphology in the Archives
+LOCATION:Building 260\, Pigott Hall\, Rm. 216
+URL:https://events.stanford.edu/event/digital-humanities-in-slavic-studies-
+ dennis-yi-tenen-vladimir-propps-morphology-in-the-archives
+DESCRIPTION:https://events.stanford.edu/event/digital-humanities-in-slavic-
+ studies-dennis-yi-tenen-vladimir-propps-morphology-in-the-archives\n\n"Vla
+ dimir Propp's Morphology in the Archives"\n\nIn this talk we will accompli
+ sh two things:  first consider the intellectual history of Propp's Morphol
+ ogy in the broader context of American and French "professional" formalism
+ s. Second\, given the generative nature of Propps's method\, we will consi
+ der it as a diagnostic tool for discovering plot reuse in fast fiction com
+ putationally.\n\nDennis Yi Tenen is a Professor of English and Comparative
+  Literature at Columbia University and a software engineer. He directs the
+  Narrative Intelligence Lab\, where he studies collective storytelling by 
+ collective means. His new book\, Author Function: Literary Labor in the Hi
+ story of Machine Intelligence\, is forthcoming with the University of Chic
+ ago Press in 2027. His recent work includes Literary Theory for Robots (No
+ rton\, 2024)\, “The Standardization of Fast Fiction” (Computational Hu
+ manities Research)\, and “Anatomy of Vaccine Hesitancy” (Narrative).
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54745924823918@didiowen
+DTSTAMP:20261210T235418Z
+DTSTART:20270209T013000Z
+DTEND:20270209T033000Z
+SUMMARY:[混合] Anesthesiology Grand Rounds with 20th US Surgeon General: 
+ Advancing Health in Turbulent Times
+LOCATION:New Stanford Hospital\, Assembly Hall (3rd floor rooftop)
+URL:https://events.stanford.edu/event/anesthesiology-grand-rounds-with-20th
+ -us-surgeon-general-advancing-health-in-turbulent-times
+DESCRIPTION:https://events.stanford.edu/event/anesthesiology-grand-rounds-w
+ ith-20th-us-surgeon-general-advancing-health-in-turbulent-times\n線上資
+ 訊:\nLink: https://stanford.zoom.us/j/98466897972?pwd=CXtWARXswbvykn49uu
+ rrRKuDlKE4UZ.1\nMeeting ID: 984 6689 7972\nPasscode: 825952\n\nFaculty\, r
+ esidents\, fellows\, students\, and staff from across the University are i
+ nvited to join the Department of Anesthesiology\, Perioperative and Pain M
+ edicine Grand Rounds at Stanford Hospital on Advancing Health in Turbulent
+  Times with Dr. Jerome Adams. The session learning objectives are:\n\n Exp
+ lore impact of social\, economic\, and healthcare system challenges on pat
+ ient outcomes and provider well-being during periods of uncertainty and ch
+ ange. Identify strategies to improve resilience\, adaptability\, and equit
+ able healthcare delivery in rapidly evolving clinical environments.Discuss
+  innovative approaches and collaborative solutions that promote sustainabl
+ e health advancement for patients\, providers\, and communities during tur
+ bulent timesDr. Adams is a former Indiana State Health Commissioner and th
+ e 20th US Surgeon General\, and currently serves as Executive Director of 
+ Health Empowerment Initiatives and the Center for Community Health Enhance
+ ment and Learning (HEAL) at Purdue University. In these roles he has promo
+ ted public policies to promote mental health and wellness\, and address su
+ bstance misuse. \n\nAs the 20th U.S. Surgeon General and a prior member of
+  the President’s Coronavirus task force\, Dr. Adams has been at the fore
+ front of America’s most pressing health challenges. A regular communicat
+ or via tv\, radio\, and print\, Dr. Adams is an expert not just in the sci
+ ence\, but also in communicating the science to the lay public and making 
+ it relevant to various audiences.
+END:VEVENT
+END:VCALENDAR

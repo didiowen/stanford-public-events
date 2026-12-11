@@ -4,7 +4,7 @@ PRODID:-//didiowen//stanford-public-events//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mine-54737948831703@didiowen
-DTSTAMP:20261209T223114Z
+DTSTAMP:20261210T235418Z
 DTSTART:20270408T003000Z
 DTEND:20270408T003000Z
 SUMMARY:[現場] Translating Indenture: The Poetry of Song and Resistance
@@ -31,8 +31,8 @@ DESCRIPTION:https://events.stanford.edu/event/translating-indenture-the-poe
  h second place and finalist for the Guyana Prize for Literature. His trans
  lations have won the Harold Morton Landon Translation Award from the Ameri
  can Academy of Poets. He has also received funding from the Massachusetts 
- Arts Council. Currently\, an associate professor\, he is an associate prof
- essor of poetry directs the MFA and undergrad creative writing program at 
- the University of Colorado\, Boulder.
+ Arts Council. Currently\, an associate professor of poetry\, he directs th
+ e MFA and undergrad creative writing program at the University of Colorado
+ \, Boulder.
 END:VEVENT
 END:VCALENDAR
