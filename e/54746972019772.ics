@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54746972019772@didiowen
+DTSTAMP:20261211T220453Z
+DTSTART:20270121T010000Z
+DTEND:20270121T010000Z
+SUMMARY:[現場] Cyberselfish\, Then and Now: Paulina Borsook in Conversati
+ on with Fred Turner
+LOCATION:Hohbach Hall\, 122
+URL:https://events.stanford.edu/event/cyberselfish-then-and-now-paulina-bor
+ sook-in-conversation-with-fred-turner
+DESCRIPTION:https://events.stanford.edu/event/cyberselfish-then-and-now-pau
+ lina-borsook-in-conversation-with-fred-turner\n\nMore than twenty years ag
+ o\, writer and journalist Paulina Borsook published a book that foresaw th
+ e dystopian tech-centered world we inhabit today: Cyberselfish: A Critical
+  Romp Through The Terribly Libertarian Culture of High Tech\, which has ju
+ st been reissued by Tin House Press.\n\nIn this conversation hosted by the
+  Silicon Valley Archives\, Borsook and Turner will revisit the book and Si
+ licon Valley of the 1990s\, with an eye to exploring the dreams of that er
+ a and the roots of our present straits.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54756096044955@didiowen
+DTSTAMP:20261211T235419Z
+DTSTART:20270106T200000Z
+DTEND:20270106T210000Z
+SUMMARY:[線上] Mental Health Technology + Innovation Hubinar: Who Decides
+  What Good Looks Like? Benchmarking AI for Mental Health
+LOCATION:
+URL:https://events.stanford.edu/event/whodecideswhatgoodlookslike
+DESCRIPTION:https://events.stanford.edu/event/whodecideswhatgoodlookslike\n
+ 報名/票券: https://stanford.zoom.us/webinar/register/WN_sWtA1GNTSty26t
+ O6hnmaYA\n\nJoin us on January 6th 12-1pm PT for a panel discussion entitl
+ ed\, "Who decides what good looks like? Benchmarking AI for Mental Health\
+ ,” co-sponsored with Stanford University's CREATE ALACRITY Center. Panel
+ ists will include: Dr. Emily Dworkin\, PhD\, Senior Clinical Safety Office
+ r at Spring Health\, Dr. Caroline Figueroa\, PhD\, Lead Clinical Scientist
+  at Vals AI\, and Matthew Flathers\, Clinical Researcher and Senior Data E
+ ngineer at the Division of Digital Psychiatry at Beth Israel Deaconess Med
+ ical Center.\n\nAs more people turn to AI chatbots and other AI-powered to
+ ols for mental health support\, important questions arise about their safe
+ ty\, reliability\, and ability to meet the needs of diverse and vulnerable
+  populations. While these tools offer tremendous potential to expand acces
+ s to mental health support\, how can we ensure that they are doing so safe
+ ly and responsibly?\n\nThis discussion will bring together three experts a
+ t the forefront of developing and evaluating AI benchmarking tools for men
+ tal health. The panel will explore what benchmarking is\, how it can be us
+ ed to assess the safety and performance of AI models in mental health cont
+ exts\, and how different approaches account for the complexities of mental
+  health and the lived experiences of end users. Panelists will share insig
+ hts from their own work\, discuss key differences and limitations of exist
+ ing benchmarking approaches\, and reflect on the role of benchmarking with
+ in the broader AI safety landscape in advancing the dev
+END:VEVENT
+END:VCALENDAR
