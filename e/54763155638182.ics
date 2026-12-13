@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54763155638182@didiowen
+DTSTAMP:20261212T185419Z
+DTSTART:20270224T210000Z
+DTEND:20270224T220000Z
+SUMMARY:[混合] Critical Reading and Writing with AI: Too Fast\, Too Furio
+ us\, Too Fake?
+LOCATION:Green Library\, Bing Wing\, Velma Denning Room (120F)
+URL:https://events.stanford.edu/event/critical-reading-and-writing-with-ai-
+ 20270224
+DESCRIPTION:https://events.stanford.edu/event/critical-reading-and-writing-
+ with-ai-20270224\n報名/票券: https://appointments.library.stanford.edu
+ /event/18235345\n\nOne of AI's promises is that it can help us do more fas
+ ter. But is faster always better? In this discussion-based workshop\, we w
+ ill explore what might be lost when we outsource reading and writing to AI
+  and we will share different perspectives on how to thoughtfully use—and
+  avoid—the technology in one's own academic and creative pursuits. Open 
+ to all.\n\nLocation: Velma Denning Room (120F)\, Green Library & Virtual (
+ zoom link provided upon registration)Date and Time: 1–2PM\, Wednesday\, 
+ February 24\, 2026Lead Instructors: Dr. Claudia Engel (Academic Technology
+  Specialist for Anthropology) and Dr. Pauline Lewis (Reference and Instruc
+ tion Librarian)Please register to attend. Registration is exclusively open
+  to current Stanford Affiliates and will be offered on a first-come\, firs
+ t-served basis. For those attending the in-person event\, please bring you
+ r Stanford ID card or mobile ID to enter the library. Virtual attendees wi
+ ll receive a Zoom link upon registration.
+END:VEVENT
+END:VCALENDAR
