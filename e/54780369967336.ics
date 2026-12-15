@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54780369967336@didiowen
+DTSTAMP:20261214T181448Z
+DTSTART:20270112T013000Z
+DTEND:20270112T030000Z
+SUMMARY:[現場] The 2027 Michel Serres Distinguished Lecture: Céline Spec
+ tor
+LOCATION:TBD
+URL:https://events.stanford.edu/event/the-2027-michel-serres-distinguished-
+ lecture-celine-spector
+DESCRIPTION:https://events.stanford.edu/event/the-2027-michel-serres-distin
+ guished-lecture-celine-spector\n\nThe Department of French and Italian pre
+ sents:\n\nThe 2027 Michel Serres Distinguished Lecture\n\nCéline Spector\
+ , professor at Université Paris-Sorbonne\, Department of Philosophy\n\nOr
+ igins of sociology: The Social Contract of Rousseau by Émile Durkheim (19
+ 18)\n\nThis contribution proposes to study the way in which Durkheim\, rea
+ ppropriated the philosophy of Rousseau in his contributions to the Revue d
+ e Métaphysique et de Morale\, volume XXV 1918. It will return to the Durk
+ heim interpretation of the second Speech\, as well as to its reading of th
+ e Geneva manuscript. It will be a question of showing by what subtle disto
+ rtion of the text Durkheim manages to impose its exegesis of Rousseau and 
+ to make it the ancestor of the idea of “social reign”\, and to identif
+ y how the Durkheimian reading of the Social Contract proceeds to an origin
+ al reinterpretation of the theory of the “general will” in sociologica
+ l terms.\n\nAux origines de la sociologie. « Le Contrat social de Roussea
+ u » d’Émile Durkheim (1918)\n\nCette contribution se propose d’étud
+ ier la manière dont Durkheim\, s’est réapproprié la philosophie de Ro
+ usseau dans ses contributions à la Revue de Métaphysique et de Morale\, 
+ tome XXV 1918. Elle reviendra sur l’interprétation durkheimienne du sec
+ ond Discours\, ainsi que sur sa lecture du manuscrit de Genève. Il s’ag
+ ira de montrer par quelle subtile distorsion du texte Durkheim parvient à
+  imposer son exégèse de Rousseau et à en faire l’ancêtre de l’idé
+ e de « règne social »\, et de cerner comment 
+END:VEVENT
+END:VCALENDAR

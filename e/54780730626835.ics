@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54780730626835@didiowen
+DTSTAMP:20261214T192735Z
+DTSTART:20270121T200000Z
+DTEND:20270121T213000Z
+SUMMARY:[現場] SCRIPTA: Beatrice Kitzinger (Art and Art History\, Princet
+ on University)
+LOCATION:McMurtry Building\, Bowes Art & Architecture Library\, Seminar Roo
+ m 201
+URL:https://events.stanford.edu/event/scripta-beatrice-kitzinger-art-and-ar
+ t-history-princeton-university
+DESCRIPTION:https://events.stanford.edu/event/scripta-beatrice-kitzinger-ar
+ t-and-art-history-princeton-university\n\nPlease join the upcoming SCRIPTA
+  talk with Beatrice Kitzinger (Art and Art History\, Princeton University)
+ .\n\nMore details to follow.\n\n \n\nSCRIPTA: Studies in Coded Reading\, I
+ dentity\, Performance\, Text\, and Agency (800–1700) is a vibrant interd
+ isciplinary research group exploring how gender and knowledge are enacted 
+ in premodern texts\, objects\, and manuscript cultures of Western Europe. 
+ Through a series of workshops\, invited lectures\, and manuscript labs\, S
+ CRIPTA brings together graduate students\, faculty\, and visiting scholars
+  from across Stanford and beyond. Highlights include workshops with leadin
+ g scholars and hands-on sessions in Special Collections\, where participan
+ ts engage directly with archival materials. The group fosters sustained di
+ scussion of works-in-progress\, creating a collaborative space for develop
+ ing dissertation chapters\, articles\, and new methodological approaches. 
+ By combining theoretical inquiry with material analysis\, SCRIPTA not only
+  examines premodern texts but also treats them as sources of critical insi
+ ght for contemporary debates on embodiment\, agency\, and textual practice
+ .
+END:VEVENT
+END:VCALENDAR

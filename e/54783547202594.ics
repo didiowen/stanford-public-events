@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54783547202594@didiowen
+DTSTAMP:20261215T031300Z
+DTSTART:20270320T160000Z
+DTEND:20270320T233000Z
+SUMMARY:[現場] 20th Annual Autism Update
+LOCATION:Li Ka Shing Center\, Berg Hall
+URL:https://events.stanford.edu/event/20th-annual-autism-update
+DESCRIPTION:https://events.stanford.edu/event/20th-annual-autism-update\n
+ 報名/票券: https://cvent.me/NWn7wM\n\nJoin us in person at Stanford fo
+ r a day on new research and evidence-based interventions for autism across
+  the lifespan.
+END:VEVENT
+END:VCALENDAR

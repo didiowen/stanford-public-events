@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54782542953498@didiowen
+DTSTAMP:20261214T232434Z
+DTSTART:20270225T210000Z
+DTEND:20270225T220000Z
+SUMMARY:[現場] Blackness in Latin America
+LOCATION:El Centro Chicano
+URL:https://events.stanford.edu/event/blackness-in-latin-america
+DESCRIPTION:https://events.stanford.edu/event/blackness-in-latin-america\n
+ 報名/票券: https://forms.gle/aV3WDJA4uk2yZfqc8\n\nSarah Bruno is an As
+ sistant Professor of Afro-Caribbean Performance and Culture in the Departm
+ ents of English and African American and African Studies at Michigan State
+  University. Born and raised on Chicago's South Side\, Bruno holds her cit
+ y and the archipelago of Puerto Rico close to her heart. She is the Lab Le
+ ad of Taller Entre Aguas\, a lab dedicated to Black Puerto Rican data and 
+ memory\, and currently she is working on her first book manuscript\, Black
+  Rican Refusal: Decolonial Postures\, Dexterity\, and Bomba Puertorriqueñ
+ a. Her research lies at the intersections of community\, Black music and d
+ ance\, ethnography\, affect\, digital humanities\, and empire. She is work
+ ing on her second project\, an interdisciplinary ethnography that draws on
+  archives and centers the experiences of Chicago Puerto Ricans under empir
+ e. She also launched the Readers Unbound Collective with Kiana Gonzalez Ce
+ deño\, a lab incubator that centers\, amplifies\, and supports book conte
+ nt creators shaping the publishing industry with record book sales and bui
+ lding online reader communities through digital literacy amid the literacy
+  crisis.
+END:VEVENT
+END:VCALENDAR
