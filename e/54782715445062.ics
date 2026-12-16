@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54782715445062@didiowen
+DTSTAMP:20261215T175741Z
+DTSTART:20270114T013000Z
+DTEND:20270114T033000Z
+SUMMARY:[現場] L.A.S.E.R. talks:  Biodesign\, AI\, Automated Reasoning
+LOCATION:The Hub
+URL:https://events.stanford.edu/event/laser-talks-biodesign-ai-automated-re
+ asoning
+DESCRIPTION:https://events.stanford.edu/event/laser-talks-biodesign-ai-auto
+ mated-reasoning\n\nDate: 13 January 2027 at 5:30pm\n\nLocation:  The Hub a
+ t Stanford Research Park (3215 Porter Dr). Please park at 3165 Porter (fre
+ e)\, end of the parking lot.\n\nThe LASERs (Leonardo Art Science Evening R
+ endezvous) are an international program of evening gatherings that bring a
+ rtists and scientists together for informal presentations and conversation
+  with an audience. This evening\, chaired by cultural historian Piero Scar
+ uffi\, will feature these talks:\n\n- Clark Barrett (Stanford) on Automate
+ d Reasoning\n\n- Virj Kan (Biodesigner) on Material Interfaces: designing 
+ regenerative systems that bridge people & nature\n\n- Mark Musen (Stanford
+ ) on "Using AI to Automate Science"\n\n- Andrew Shen (Stanford) on "Unlock
+ ing LLM Creativity in Science through Analogical Reasoning"\n\nClark Barre
+ tt is the Corbel Professor (Research) of Computer Science in the School of
+  Engineering at Stanford University and the director of the Stanford Cente
+ r for Automated Reasoning (Centaur)\, co-director of the Stanford Center f
+ or AI Safety\, and a member of the CSLib steering committee. His expertise
+  is in automated reasoning and its applications.\n\nVirj Kan is a designer
+ \, engineer\, media artist\, and entrepreneur. Her work investigates new p
+ aradigms for design\, through transdisciplinary research and technology de
+ velopment. Her work centers on reshaping human relationships with the envi
+ ronment and each other. She is the CEO of Primitives Biodesign\, a biomate
+ rials firm that produces functional\, intelligent\, and biodegradab
+END:VEVENT
+END:VCALENDAR

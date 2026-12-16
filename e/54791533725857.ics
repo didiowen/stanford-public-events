@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54791533725857@didiowen
+DTSTAMP:20261215T235426Z
+DTSTART:20270222T200000Z
+DTEND:20270222T210000Z
+SUMMARY:[線上] Laura Veldkamp: Valuing AI and the Data Behind It
+LOCATION:
+URL:https://events.stanford.edu/event/laura-veldkamp-valuing-ai-and-the-dat
+ a-behind-it
+DESCRIPTION:https://events.stanford.edu/event/laura-veldkamp-valuing-ai-and
+ -the-data-behind-it\n報名/票券: https://digitaleconomy.stanford.edu/ev
+ ent/laura-veldkamp-valuing-ai-and-the-data-behind-it/\n\nHow valuable is a
+ rtificial intelligence for firms and how much of that value comes from the
+  data it is trained on? Answering these questions is challenging because t
+ he value of AI depends on its training data\, while the value of data depe
+ nds on the technology to process it.\n\nWe develop a model of this interde
+ pendence and combine it with labor market data to disentangle the values. 
+ This approach allows us to explore why some industries benefit more from A
+ I adoption than others and how costly AI taxation might be.
+END:VEVENT
+END:VCALENDAR

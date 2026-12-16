@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54789422097864@didiowen
+DTSTAMP:20261215T175442Z
+DTSTART:20270223T013000Z
+DTEND:20270223T030000Z
+SUMMARY:[現場] Race and Gender in the Global Hispanophone: Professor Heat
+ her Jerónimo
+LOCATION:Building 260\, Pigott Hall\, Room 252
+URL:https://events.stanford.edu/event/race-and-gender-in-the-global-hispano
+ phone-professor-heather-jeronimo
+DESCRIPTION:https://events.stanford.edu/event/race-and-gender-in-the-global
+ -hispanophone-professor-heather-jeronimo\n\nThe Race and Gender in the Glo
+ bal Hispanophone (RGGH) Research Group serves as a dynamic platform within
+  the DLCL to foster critical dialogue within emerging scholarship on Ibero
+ -American cultures\, with a dedicated focus on race and gender. Our group 
+ curates engaging events showcasing diverse methodological approaches to qu
+ estions about identity and representation. From thought-provoking analyses
+  of political discontents in contemporary Argentinian cinema to compelling
+  discussions on affective histories shaping the Iberian world\, our sessio
+ ns have attracted scholars and students alike from various academic discip
+ lines and institutions. \n\nIn RGGH\, we are committed to engaging in mean
+ ingful conversations with Spanish-speaking communities worldwide\, emphasi
+ zing a nuanced exploration of gender and race beyond conventional framewor
+ ks. By welcoming external visitors and continuing to showcase groundbreaki
+ ng research\, we aim to contribute to a broader understanding of race and 
+ gender studies while providing invaluable networking and professional deve
+ lopment opportunities for graduate students. \n\nJoin us as we embark on t
+ his journey of scholarly exploration through identity\, insurgency\, and r
+ epresentation in the Spanish-speaking world!
+END:VEVENT
+END:VCALENDAR

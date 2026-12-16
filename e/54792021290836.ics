@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54792021290836@didiowen
+DTSTAMP:20261216T013413Z
+DTSTART:20270406T003000Z
+DTEND:20270406T023000Z
+SUMMARY:[混合] Anesthesiology Grand Rounds with Matt Abrahams on Compelli
+ ng Communication
+LOCATION:New Stanford Hospital\, Assembly Hall
+URL:https://events.stanford.edu/event/anesthesiology-grand-rounds-with-matt
+ -abrahams-on-compellingcommunication
+DESCRIPTION:https://events.stanford.edu/event/anesthesiology-grand-rounds-w
+ ith-matt-abrahams-on-compellingcommunication\n線上資訊:\nLink: https:
+ //stanford.zoom.us/j/98466897972?pwd=CXtWARXswbvykn49uurrRKuDlKE4UZ.1\nMee
+ ting ID: 984 6689 7972\nPasscode: 825952\n\nFaculty\, trainees\, students\
+ , and staff across the University are invited to join the Department of An
+ esthesiology\, Perioperative and Pain Medicine for Evening Edition Grand R
+ ounds at Stanford Hospital.\n\nMany of us can struggle to convey their mes
+ sages in a clear\, concise\, and compelling manner. When your strategic co
+ mmunication resonates with your audience in a well-organized and clear way
+ \, it is far more likely to be impactful and acted upon. In this session\,
+  you will learn how to design and integrate your messages in service of yo
+ ur speaking goal(s) -- regardless of delivery modality (e.g.\, emails\, me
+ mos\, slides\, or answers to questions). You will get hands-on practice wi
+ th and feedback on writing messages that help your audience to better unde
+ rstand and remember your message long after you're done.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54792096382295@didiowen
+DTSTAMP:20261216T013507Z
+DTSTART:20270504T003000Z
+DTEND:20270504T023000Z
+SUMMARY:[混合] Anesthesiology Grand Rounds with Dr. Wendy Dean on Reframi
+ ng Distress: Why Moral Injury Matters
+LOCATION:New Stanford Hospital\, Assembly Hall
+URL:https://events.stanford.edu/event/anesthesiology-grand-rounds-with-dr-w
+ endy-dean-on-reframing-distress-why-moral-injury-matters
+DESCRIPTION:https://events.stanford.edu/event/anesthesiology-grand-rounds-w
+ ith-dr-wendy-dean-on-reframing-distress-why-moral-injury-matters\n線上
+ 資訊:\nLink: https://stanford.zoom.us/j/98466897972?pwd=CXtWARXswbvykn4
+ 9uurrRKuDlKE4UZ.1\nMeeting ID: 984 6689 7972\nPasscode: 825952\n\nFaculty\
+ , trainees\, students\, and staff across the University are invited to joi
+ n the Department of Anesthesiology\, Perioperative and Pain Medicine for E
+ vening Edition Grand Rounds at Stanford Hospital.\n\nHealers make a promis
+ e\, when entering their profession\, to put their patients’ needs first.
+  That promise is ever \nharder to keep in today’s corporatized healthcar
+ e environments. Learn what moral injury is\, what drives it\, and \nhow 
+ – together – we can stand up for better.\n\nLearning objectives:\n\nFo
+ llowing this activity\, participants should be able to:\n1. Articulate the
+  extent of clinician distress\n2. Describe how moral injury differs from b
+ urnout\n3. Name three (or more) approaches to addressing moral injury
+END:VEVENT
+END:VCALENDAR

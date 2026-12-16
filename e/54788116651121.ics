@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54788116651121@didiowen
+DTSTAMP:20261215T142429Z
+DTSTART:20270227T030000Z
+DTEND:20270227T050000Z
+SUMMARY:[現場] PERFORMANCE | Young Choreographers Festival 2027
+LOCATION:Roble Gym\, Big Studio 113
+URL:https://events.stanford.edu/event/ycf-2027
+DESCRIPTION:https://events.stanford.edu/event/ycf-2027\n\nMore Details TBA\
+ n\nThe Young Choreographers Festival (YCF) is an opportunity for emerging 
+ choreographers to create new work with the support and mentorship of Stanf
+ ord TAPS Faculty. Now in its fourth rendition\, YCF continues to uplift th
+ e voices of Stanford’s student choreographers. We invite you to celebrat
+ e these young choreographers and the premiere of their new works at the cu
+ lminating performance!
+END:VEVENT
+END:VCALENDAR
