@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54809163876195@didiowen
+DTSTAMP:20261217T232425Z
+DTSTART:20270222T200000Z
+DTEND:20270222T213000Z
+SUMMARY:[現場] Investigating the Green and AI Boom: Press Freedom\, Media
+  Resilience and Innovation in Southeast Asia
+LOCATION:Encina Hall\, Philippines Conference Room\, 3rd Floor
+URL:https://events.stanford.edu/event/investigating-the-green-and-ai-boom-p
+ ress-freedom-media-resilience-and-innovation-in-southeast-asia
+DESCRIPTION:https://events.stanford.edu/event/investigating-the-green-and-a
+ i-boom-press-freedom-media-resilience-and-innovation-in-southeast-asia\n
+ 報名/票券: https://forms.gle/tx52eQvoEc9qJ6hJA\n\nThe global push for 
+ electric vehicles\, renewable energy and artificial intelligence depends o
+ n raw materials\, and a growing share of them comes from Southeast Asia. A
+ cross the region\, extraction is expanding to feed these supply chains\, f
+ rom rare earth mining in Myanmar and nickel mining in Indonesia to rubber 
+ plantations in Cambodia and Laos. Local communities often pay the price th
+ rough polluted water\, lost land and forests\, and damaged livelihoods.\n\
+ nInvestigative journalists are among the few documenting these costs\, and
+  the local and international actors behind them\, who often collude with p
+ oliticians to bypass laws with impunity. These journalists work in countri
+ es where press freedom is shrinking\, under censorship and authoritarian r
+ ule\, often with small teams and limited funding.\n\nThese constraints hav
+ e pushed journalists in the region to innovate. With the help of AI\, they
+  use data\, satellite imagery and open-source research to document what th
+ ey cannot safely access and to trace supply chains across borders. They al
+ so form collaborations that protect them and extend their reach.\n\nIn thi
+ s talk\, Kuang Keng Kuek Ser\, Senior Editor at the Pulitzer Center and a 
+ John S. Knight Journalism Fellow at Stanford\, draws on recent investigati
+ ons to show how this innovation keeps investigative journalism alive under
+  pressure. He will also look at where today's AI tools fall short for jour
+ nalists working in high-risk\, low-resource settings\, and what researcher
+ s\, technologists and fu
+END:VEVENT
+END:VCALENDAR

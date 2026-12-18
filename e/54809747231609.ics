@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54809747231609@didiowen
+DTSTAMP:20261218T012415Z
+DTSTART:20271115T191500Z
+DTEND:20271115T200000Z
+SUMMARY:[現場] November Museum Minis: Storytime at the Anderson
+LOCATION:Anderson Collection\, The Denning Family Resource Center 
+URL:https://events.stanford.edu/event/November-27-museum-minis-storytime-at
+ -the-anderson
+DESCRIPTION:https://events.stanford.edu/event/November-27-museum-minis-stor
+ ytime-at-the-anderson\n\nMuseum Minis is a welcoming monthly storytime at 
+ the Anderson Collection for children ages 0–5 and their caregivers. Each
+  session features two engaging\, age-appropriate books inspired by the ess
+ ential elements of art—line\, color\, shape\, and texture—introducing 
+ young children to these ideas and connecting them to artworks in the museu
+ m’s collection. Together\, families are invited to look closely\, notice
+  details\, and experience the museum environment in an accessible\, joyful
+  way. The Anderson Collection is home to works by artists such as Jackson 
+ Pollock\, Mark Rothko\, Joan Mitchell\, and Nick Cave. The morning conclud
+ es with a light snack and time to connect.\n\n \n\nOur storyteller\, Maria
+ \, is a Visitor Experience Assistant and Museum Engagement Guide at the An
+ derson Collection. She brings a deep love of art\, storytelling\, and comm
+ unity to her work\, and believes that every artwork — and every person 
+ — holds a story worth sharing. Outside the museum\, she enjoys prioritiz
+ ing wellness and slowing down with a good cup of tea.\n\nNo RSVP necessary
+ \, walk-ins welcome!
+END:VEVENT
+END:VCALENDAR

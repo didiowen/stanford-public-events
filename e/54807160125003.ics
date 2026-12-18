@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54807160125003@didiowen
+DTSTAMP:20261217T182422Z
+DTSTART:20270125T210000Z
+DTEND:20270125T220000Z
+SUMMARY:[現場]  Using Source-Grounded AI for Research\, Organization\, an
+ d Visualization
+LOCATION:Building 200\, History Corner\, 307
+URL:https://events.stanford.edu/event/using-source-grounded-ai-for-research
+ -organization-and-visualization
+DESCRIPTION:https://events.stanford.edu/event/using-source-grounded-ai-for-
+ research-organization-and-visualization\n報名/票券: https://forms.gle/
+ fpuz9oYM735viPFp9\n\nDate and Time: 1–2PM\, Monday\, January 25\, 2026Lo
+ cation: Room 307\, Building 200 (Lane History Corner) and ZoomInstructor: 
+ Anne Ladyem McDivitt (Academic Technology Specialist for History)This work
+ shop will demonstrate methods of using Gemini Notebook\, a source-grounded
+  AI tool that can assist with research\, organization\, and visualization.
+  Gemini Notebook uses the sources you give it (and does not train on them!
+ ) to work with you to gain insight into your documents\, either as a resea
+ rch tool or a study method.\n\nPlease register to attend. Registration is 
+ exclusively open to current Stanford affiliates and will be offered on a f
+ irst-come\, first-served basis.
+END:VEVENT
+END:VCALENDAR

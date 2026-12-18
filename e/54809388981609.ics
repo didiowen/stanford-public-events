@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54809388981609@didiowen
+DTSTAMP:20261218T002434Z
+DTSTART:20270309T013000Z
+DTEND:20270309T033000Z
+SUMMARY:[現場] Anesthesiology Grand Rounds with Michael Koeris\, PhD from
+  Defense Advanced Research Projects Agency (DARPA)
+LOCATION:New Stanford Hospital (500P)\, Assembly Hall (3rd floor rooftop)
+URL:https://events.stanford.edu/event/anesthesiology-grand-rounds-with-mich
+ ael-koeris-phd-from-biological-technologies-office-of-darpa
+DESCRIPTION:https://events.stanford.edu/event/anesthesiology-grand-rounds-w
+ ith-michael-koeris-phd-from-biological-technologies-office-of-darpa\n\nFac
+ ulty\, residents\, fellows\, students\, and staff from across the Universi
+ ty are invited to join the Department of Anesthesiology\, Perioperative an
+ d Pain Medicine Grand Rounds at Stanford Hospital for our guest speaker on
+  March 8th at 5:30pm.\n\nMichael Koeris\, Ph.D.\, is a special assistant t
+ o the director and has served as the Biological Technologies Office direct
+ or. His research and teaching focus on all aspects of chemistry\, manufact
+ uring\, and control for microbiome medicines\, as well as advanced cell an
+ d gene therapy approaches.\n\nBefore coming to DARPA\, Koeris served as pr
+ ofessor of bioprocessing and as a member of the Amgen Bioprocessing Center
+  in the Department of Biological Engineering and Management at the Keck Gr
+ aduate Institute. \n\nHe also advised the NIH’s RADx initiative as a Por
+ tfolio Executive\, assisting with the rapid development\, clinical validat
+ ion\, manufacturing and distribution of Sars-CoV-2 diagnostic tests throug
+ hout the pandemic. Prior to joining KGI in 2020\, Koeris actively started\
+ , grew\, and exited biotechnology startups\, both as founder and senior le
+ ader\, as well as a member of the Board of Directors. He holds more than a
+  dozen patents through the U.S. and internationally. His entrepreneurial c
+ areer began by spinning out Sample6\, which was recognized by Forbes as on
+ e of the 25 hottest AgTech startups in 2017 and was acquired later that ye
+ ar. \n\nKoeris serves as a Board Director of global\, non-profit repositor
+ y AddGene\, and in the past served on boards of c
+END:VEVENT
+END:VCALENDAR
