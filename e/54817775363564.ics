@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54817775363564@didiowen
+DTSTAMP:20261219T114352Z
+DTSTART:20261227T210000Z
+DTEND:20261227T220000Z
+SUMMARY:[現場] CANCELLED Public Tour | A Closer Look
+LOCATION:Cantor Arts Center
+URL:https://events.stanford.edu/event/copy-of-public-tour-a-closer-look-515
+ 6
+DESCRIPTION:https://events.stanford.edu/event/copy-of-public-tour-a-closer-
+ look-5156\n\nDiscover new details\, perspectives\, and connections with Ca
+ ntor’s “A Closer Look” tours. Led by a Stanford Student Guide or vol
+ unteer Museum Engagement Guide\, each tour focuses on three to four artwor
+ ks organized around a theme\, providing participants with opportunities fo
+ r contemplation and conversation.\n\nFirst come\, first served. Tours do n
+ ot require a reservation and are free of charge. The tour will last betwee
+ n 45 minutes and an hour\, depending on the flow of conversation! Please c
+ heck in at the visitor services desk* in the main museum lobby.\n\n*If you
+  plan to bring a large group with you (10 people or more)\, please notify 
+ us one week in advance via this form so we can inform our Guides. Thank yo
+ u!
+END:VEVENT
+END:VCALENDAR

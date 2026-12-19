@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54816293283927@didiowen
+DTSTAMP:20261218T185454Z
+DTSTART:20270121T200000Z
+DTEND:20270121T211500Z
+SUMMARY:[線上] Susan Hyde — Trends in Elections and (Eroding) Global Su
+ pport for Democracy
+LOCATION:https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYb
+ lZSqedf.1
+URL:https://events.stanford.edu/event/susan-hyde-trends-in-elections-and-er
+ oding-global-support-for-democracy
+DESCRIPTION:https://events.stanford.edu/event/susan-hyde-trends-in-election
+ s-and-eroding-global-support-for-democracy\n線上連結: https://stanford
+ .zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1\n\nHow should 
+ scholars assess the trajectory of democracy globally? We propose a new app
+ roach to considering this question\, rooted in the assessment of trends in
+  elections over time\, and explore recent trends relative to periods in wh
+ ich democracy promotion was less contested and a higher priority for Weste
+ rn democracies in their foreign relations. Elections are moments when coun
+ try-level changes in democratic quality are observable\, but they are also
+  inconsistent spatially and temporally\, potentially contributing imprecis
+ e measures of aggregate global changes in given years. To account for this
+  imbalance\, we assess electoral quality within five-year moving windows a
+ nd divide our assessment into three levels of incumbent control: systemic\
+ , covering the existence of nominal competition\; structural\, reflecting 
+ the degree to which power can actually change hands\; and agentic\, relati
+ ng to the electoral environment over which incumbents have more direct con
+ trol. We reveal that\, while the post-Cold War era featured large democrat
+ ic gains across all three levels\, recent concerns about democratic backsl
+ iding are rooted more narrowly in the agentic level. We also show that muc
+ h of the recent reversion is limited to regimes that advanced toward democ
+ racy after 1991. This suggests that\, while "pseudo-democratic" leaders ar
+ e still trying to maintain the facade of democracy\, they have been more w
+ illing to distort the playing field\, contributing to rising concerns abou
+ t global backsliding\, ev
+END:VEVENT
+END:VCALENDAR

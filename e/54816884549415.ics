@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54816884549415@didiowen
+DTSTAMP:20261218T202426Z
+DTSTART:20270211T200000Z
+DTEND:20270211T211500Z
+SUMMARY:[線上] Lina Skogland — The Revolution Will Not Be Telegraphed: 
+ Information and Political Realignment During the Eighteenth Brumaire of Lo
+ uis Bonaparte
+LOCATION:https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYb
+ lZSqedf.1
+URL:https://events.stanford.edu/event/lina-skogland-the-revolution-will-not
+ -be-telegraphed-information-and-political-realignment-during-the-eighteent
+ h-brumaire-of-louis-bonaparte
+DESCRIPTION:https://events.stanford.edu/event/lina-skogland-the-revolution-
+ will-not-be-telegraphed-information-and-political-realignment-during-the-e
+ ighteenth-brumaire-of-louis-bonaparte\n線上連結: https://stanford.zoom
+ .us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYblZSqedf.1\n\nHow does control
+  over information shape the outcome of an autocratic transition? Autocrats
+  facing political instability often cut horizontal communication among cit
+ izens while saturating vertical channels with propaganda. This paper studi
+ es this strategy during a coup against a democratic regime. More specifica
+ lly\, it explores the role of vertical broadcasts from the capital in prev
+ enting the coordination of pro-democracy citizens while securing the reali
+ gnment of state agents. Based on Louis-Napoleon Bonaparte’s coup in Dece
+ mber 1851 that caused the breakdown of the Second Republic (1848-1852)\, I
+  study the effect of delays in telegraphic communications between Paris an
+ d the départements on the dynamics of local pro-democracy protests in a c
+ ontext characterized by near absolute censorship. I collected and digitize
+ d the full record of telegraphic dispatches exchanged between the capital 
+ and the rest of France during the coup. This rich dataset allows an examin
+ ation of the effects of vertical information flows on mobilization and rea
+ lignment. I model the stream of official communications during the coup th
+ rough a simulation\, and find that when the coup-plotters controlled infor
+ mation flows in and out of the capital\, they could prevent the rise of pr
+ o-democracy dissent and clear the path towards autocracy. By contrast\, wh
+ en communications with Paris were less reliable and updates less frequent\
+ , I show that anti-coup mobilization was more likely and I provide descrip
+ tive evidence
+END:VEVENT
+END:VCALENDAR

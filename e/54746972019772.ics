@@ -4,7 +4,7 @@ PRODID:-//didiowen//stanford-public-events//EN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mine-54746972019772@didiowen
-DTSTAMP:20261216T173804Z
+DTSTAMP:20261218T183832Z
 DTSTART:20270121T010000Z
 DTEND:20270121T010000Z
 SUMMARY:[現場] Cyberselfish\, Then and Now: Paulina Borsook in Conversati
@@ -22,6 +22,7 @@ DESCRIPTION:https://events.stanford.edu/event/cyberselfish-then-and-now-pau
  ued by Tin House Press.\n\nIn this conversation hosted by the Silicon Vall
  ey Archives\, Borsook and Turner will revisit the book and Silicon Valley 
  of the 1990s\, with an eye to exploring the dreams of that era and the roo
- ts of our present straits.
+ ts of our present straits. \n\nCopies of Cyberselfish will be on hand and 
+ available for purchase.
 END:VEVENT
 END:VCALENDAR

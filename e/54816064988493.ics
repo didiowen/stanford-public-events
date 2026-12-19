@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54816064988493@didiowen
+DTSTAMP:20261218T182429Z
+DTSTART:20270107T200000Z
+DTEND:20270107T211500Z
+SUMMARY:[線上] Kathryn Stoner — Personae Non Gratae: The Curious Logic 
+ of Russian and American Citizen Sanctions
+LOCATION:https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYb
+ lZSqedf.1
+URL:https://events.stanford.edu/event/kathryn-stoner-personae-non-gratae-th
+ e-curious-logic-of-russian-and-american-citizen-sanctions
+DESCRIPTION:https://events.stanford.edu/event/kathryn-stoner-personae-non-g
+ ratae-the-curious-logic-of-russian-and-american-citizen-sanctions\n線上
+ 連結: https://stanford.zoom.us/j/91095110211?pwd=7cFqaNJYtxpzTAVsDjVqBYb
+ lZSqedf.1\n\nThis paper asks why Russia and the United States\, since 2013
+ \, have adopted the practice of targeting sanctions at select groups of on
+ e another’s citizens. The analysis is based on two original data sets: t
+ he roughly 1\,860 Russians sanctioned as “specially designated nationals
+ " by the United States and the more than 2\,100 Americans similarly sancti
+ oned by Russia\, coded by occupation and affiliation\, and dating from ini
+ tial short lists of names stemming from the Magnitsky Law in the United St
+ ates in 2013 and Russia’s response in the “Dima Yakovlev Law”  throu
+ gh October of 2026.\n\nWhile some analysts of Russia have argued that ther
+ e is little or no logic in whom Russia has sanctioned\, the paper finds th
+ at Russia’s list of Americans singled out for sanction is best understoo
+ d in the context of who the United States has added to its list of Russian
+ s targeted for individual sanctions. Before February 24\, 2022\, and Russi
+ a’s full-scale invasion of Ukraine\, the Russian Ministry of Foreign Aff
+ airs answered each US round of sanctioned Russians within days or weeks wi
+ th a list of Americans that largely shadowed by occupation additions to th
+ e US list of sanctioned Russians. The logic of reciprocity in Russia’s l
+ ist held through mid 2022\, but then Russia began to sanction Americans wi
+ th no American list of corresponding sanctioned Russians.\n\nRussia includ
+ ed hundreds of think-tank staff\, academics\, and journalists\, eventually
+  exceeding the overall number of Russians that the United States ha
+END:VEVENT
+END:VCALENDAR
