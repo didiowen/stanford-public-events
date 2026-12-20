@@ -2462,28 +2462,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
   (General and Thoracic).
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-53737430759627@didiowen
-DTSTAMP:20261219T113614Z
-DTSTART:20261219T210000Z
-DTEND:20261219T220000Z
-SUMMARY:[現場] Public Tour | A Closer Look
-LOCATION:Cantor Arts Center
-URL:https://events.stanford.edu/event/public-tour-a-closer-look
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/53737430759627.ics\nhttps://events.stanford.edu/event/publ
- ic-tour-a-closer-look\n\nDiscover new details\, perspectives\, and connect
- ions with Cantor’s “A Closer Look” tours. Led by a Stanford Student 
- Guide or volunteer Museum Engagement Guide\, each tour focuses on three to
-  four artworks organized around a theme\, providing participants with oppo
- rtunities for contemplation and conversation.\n\nFirst come\, first served
- . Tours do not require a reservation and are free of charge. The tour will
-  last between 45 minutes and an hour\, depending on the flow of conversati
- on! Please check in at the visitor services desk* in the main museum lobby
- .\n\n*If you plan to bring a large group with you (10 people or more)\, pl
- ease notify us one week in advance via this form so we can inform our Guid
- es. Thank you!
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-53737430760652@didiowen
 DTSTAMP:20261219T113614Z
 DTSTART:20261220T210000Z
@@ -4066,28 +4044,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  .\n\n*If you plan to bring a large group with you (10 people or more)\, pl
  ease notify us one week in advance via this form so we can inform our Guid
  es. Thank you!
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-53737452726379@didiowen
-DTSTAMP:20261219T113614Z
-DTSTART:20261219T230000Z
-DTEND:20261220T000000Z
-SUMMARY:[現場] Public Tour | A Closer Look
-LOCATION:Cantor Arts Center
-URL:https://events.stanford.edu/event/copy-of-public-tour-a-closer-look
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/53737452726379.ics\nhttps://events.stanford.edu/event/copy
- -of-public-tour-a-closer-look\n\nDiscover new details\, perspectives\, and
-  connections with Cantor’s “A Closer Look” tours. Led by a Stanford 
- Student Guide or volunteer Museum Engagement Guide\, each tour focuses on 
- three to four artworks organized around a theme\, providing participants w
- ith opportunities for contemplation and conversation.\n\nFirst come\, firs
- t served. Tours do not require a reservation and are free of charge. The t
- our will last between 45 minutes and an hour\, depending on the flow of co
- nversation! Please check in at the visitor services desk* in the main muse
- um lobby.\n\n*If you plan to bring a large group with you (10 people or mo
- re)\, please notify us one week in advance via this form so we can inform 
- our Guides. Thank you!
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-53737452728428@didiowen
@@ -5788,40 +5744,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  ’ honoree.
 END:VEVENT
 BEGIN:VEVENT
-UID:stanford-53818815601776@didiowen
-DTSTAMP:20261219T112403Z
-DTSTART:20261219T220000Z
-DTEND:20261219T230000Z
-SUMMARY:[現場] Gallery Conversations | JANE!
-LOCATION:Cantor Arts Center\, Stanford Family Room (122)
-URL:https://events.stanford.edu/event/copy-of-gallery-conversations-jane202
- 627
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/53818815601776.ics\nhttps://events.stanford.edu/event/copy
- -of-gallery-conversations-jane202627\n\nJoin us for casual in-gallery conv
- ersations in our special exhibition\, JANE!\, facilitated by our Museum En
- gagement Guides. Enjoy a spotlight tour focusining on a single object\, fo
- llowed by an open conversation. \n\nCurated by Associate Curator of Europe
- an Art\, Patrick R. Crowley\, JANE! celebrates the aesthetic and affective
-  excesses of Jane Stanford\, the Gilded Age founder and matriarch of Stanf
- ord University. Bringing together precious keepsakes\, souvenirs\, archaeo
- logical detritus\, and spooky messages from beyond the grave\, the exhibit
- ion reveals the campy underside of a familiar biography and perhaps an eve
- n more familiar murder mystery.\n\nFrom her elegant French gowns to a colo
- ssal painting of her jewels\, from the Egyptian artifacts she acquired for
-  her fledgling museum to a container of her beauty cream excavated from he
- r Palo Alto mansion destroyed in the 1906 San Francisco earthquake\, JANE!
-  presents various idiosyncratic artifacts of Stanford lore—many of them 
- shown for the very first time—and very probably for the last.\n\nWe grat
- efully acknowledge lead support for JANE! provided by Pamela and David Hor
- nik. Sustained support generously provided by The C. Diane Christensen Fun
- d for African Art.\n\n---\n\nPublic tours are free for all. Please check i
- n at the visitor services desk* in the main museum lobby.\n\n*If you plan 
- to bring a large group with you (10 people or more)\, please notify us one
-  week in advance via this form so we can inform our Guides. Thank you!\n\n
- IMAGE: Astley D. 
-END:VEVENT
-BEGIN:VEVENT
 UID:stanford-53818815603825@didiowen
 DTSTAMP:20261219T112403Z
 DTSTART:20261220T220000Z
@@ -6259,7 +6181,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-53954321811562@didiowen
-DTSTAMP:20261219T081754Z
+DTSTAMP:20261220T081751Z
 DTSTART:20270126T000000Z
 DTEND:20270126T011500Z
 SUMMARY:[現場] Simon DeDeo | Proofs and reasons in the age of artificial 
@@ -8877,7 +8799,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54511632400099@didiowen
-DTSTAMP:20261219T081716Z
+DTSTAMP:20261220T081712Z
 DTSTART:20270202T200000Z
 DTEND:20270202T213000Z
 SUMMARY:[線上] The Art of Changing Habits
@@ -8907,7 +8829,7 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54511632767757@didiowen
-DTSTAMP:20261219T081721Z
+DTSTAMP:20261220T081716Z
 DTSTART:20270213T000000Z
 DTEND:20270213T010000Z
 SUMMARY:[線上] The Art and Science of Breathing (February 12 - 26)
@@ -9655,21 +9577,6 @@ DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
  Discuss the causes of heavy menstrual bleeding\n3. Identify treatment opti
  ons for heavy menstrual bleeding in teens and young adults\n\nAccreditatio
  nIn support of improving patient care\, Stanfor
-END:VEVENT
-BEGIN:VEVENT
-UID:stanford-54605101125375@didiowen
-DTSTAMP:20261219T113816Z
-DTSTART:20261219T230000Z
-DTEND:20261219T230000Z
-SUMMARY:[現場] Green Library Book Display: Family Sagas
-LOCATION:Hohbach Hall
-URL:https://events.stanford.edu/event/green-library-book-display-family-sag
- as
-DESCRIPTION:➕ 加到我的行事曆: https://didiowen.github.io/stanford-
- public-events/e/54605101125375.ics\nhttps://events.stanford.edu/event/gree
- n-library-book-display-family-sagas\n\nGreen Library's latest book display
-  features books and stories about family sagas. All books are available to
-  check out.
 END:VEVENT
 BEGIN:VEVENT
 UID:stanford-54605101127424@didiowen
