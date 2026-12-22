@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54844706135166@didiowen
+DTSTAMP:20261221T235439Z
+DTSTART:20270115T030000Z
+DTEND:20270115T030000Z
+SUMMARY:[線上] Could Lung Cancer Screening Be Right for Me?
+LOCATION:https://healthlibrary.stanford.edu/lectures-events.html#lung-cance
+ r-screening
+URL:https://events.stanford.edu/event/could-lung-cancer-screening-be-right-
+ for-me
+DESCRIPTION:https://events.stanford.edu/event/could-lung-cancer-screening-b
+ e-right-for-me\n線上連結: https://healthlibrary.stanford.edu/lectures-
+ events.html#lung-cancer-screening\n報名/票券: https://healthlibrary.st
+ anford.edu/lectures-events.html#lung-cancer-screening\n\nJeffrey Velotta\,
+  MD\, FACS\, will provide an overview of lung cancer screening including w
+ ho should ask about getting screened\, what to expect during a low-dose CT
+  scan\, how to understand your results\, and next steps. This talk will he
+ lp you be informed when discussing lung cancer screening with your healthc
+ are provider. \n\nJeffrey B. Velotta\, MD\, FACS\, is a thoracic surgeon a
+ nd clinical associate professor in Stanford Medicine's division of thoraci
+ c surgery. His clinical interests include minimally invasive lung cancer s
+ urgery and image-guided techniques for small lung nodules.
+END:VEVENT
+END:VCALENDAR

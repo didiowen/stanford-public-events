@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//didiowen//stanford-public-events//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mine-54844633403027@didiowen
+DTSTAMP:20261221T235438Z
+DTSTART:20270113T030000Z
+DTEND:20270113T030000Z
+SUMMARY:[線上] Small Shifts\, Big Wins: The Science of Behavior Change an
+ d Goal Setting
+LOCATION:https://healthlibrary.stanford.edu/lectures-events.html#behavior-c
+ hange
+URL:https://events.stanford.edu/event/small-shifts-big-wins-the-science-of-
+ behavior-change-and-goal-setting
+DESCRIPTION:https://events.stanford.edu/event/small-shifts-big-wins-the-sci
+ ence-of-behavior-change-and-goal-setting\n線上連結: https://healthlibr
+ ary.stanford.edu/lectures-events.html#behavior-change\n報名/票券: http
+ s://healthlibrary.stanford.edu/lectures-events.html#behavior-change\n\nWe
+ ’ve been sold the idea that getting healthier requires a lifestyle overh
+ aul and endless willpower\, which is why many of us set ambitious goals on
+  Monday only to burn out by Friday. Instead of blaming yourself when a new
+  routine fails to stick\, let's look at the behavioral science of how huma
+ ns change. Why do big\, exciting goals so often backfire? How does the bra
+ in wire in a new habit\, and why do tiny adjustments work so much better t
+ han sheer grit? Join us for a practical\, research-backed conversation on 
+ how to set goals that fit into your real life\, so you can stop starting o
+ ver on Monday and instead make small shifts that actually last.\n\nLeah Gr
+ oppo\, MS\, RD\, CDCES\, BC-ADM\, is a registered dietitian and certified 
+ diabetes care and education specialist at Stanford Health Care.
+END:VEVENT
+END:VCALENDAR
